@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulários - Componentes TecnOficina</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="forms.css">
+<style>body { font-family: Inter, sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 20px; } .container { max-width: 600px; margin: 0 auto; } h1 { color: #00E5FF; margin-bottom: 20px; }</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<div class="container">
+  <h1><i class="fas fa-form"></i> Componente: Formulários</h1>
+
+  <form class="form">
+    <div class="form-group">
+      <label for="nome">Nome Completo</label>
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <small class="form-text">Campo obrigatório</small>
+    </div>
+
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" placeholder="seu@email.com" required>
+      <small class="form-text">Usaremos para contato</small>
+    </div>
+
+    <div class="form-group">
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" placeholder="Sua mensagem aqui..." rows="5"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label class="checkbox">
+        <input type="checkbox" checked>
+        <span>Concordo com os termos</span>
+      </label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+      <i class="fas fa-send"></i> Enviar
+    </button>
+  </form>
+</div>
+</body>
+</html>

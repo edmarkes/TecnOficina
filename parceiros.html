@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="description" content="Conheça nossos parceiros e empreendimentos — impressão 3D, desidratação de alimentos e mais.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.png">
+<title>Parceiros — TecnOficina</title>
+<meta property="og:title" content="Parceiros — TecnOficina">
+<meta property="og:description" content="Conheça nossos parceiros e empreendimentos — impressão 3D, desidratação de alimentos e mais.">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta property="og:url" content="https://tecnoficina.com.br/parceiros.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Parceiros — TecnOficina">
+<meta name="twitter:description" content="Conheça nossos parceiros e empreendimentos — impressão 3D, desidratação de alimentos e mais.">
+<meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
+
+<script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="css/style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<header class="navbar">
+<div class="container">
+<a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li>
+<li><a href="loja.html">Loja</a></li>
+<li><a href="index.html#contato">Contato</a></li>
+<li><a href="login.html">Entrar</a></li>
+                <li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
+<li class="nav-footer-link"><a href="/clube-membros.html">Membros</a></li>
+<li class="nav-footer-link"><a href="/doar.html">Doações</a></li>
+<li class="nav-footer-link"><a href="/avaliacoes.html">Avaliações</a></li>
+<li class="nav-footer-link"><a href="/parceiros.html">Parceiros</a></li>
+<li class="nav-footer-link"><a href="forum.html">Fórum</a></li>
+<li class="nav-footer-link"><a href="depoimento.html">Depoimentos</a></li>
+<li class="nav-footer-link"><a href="/#contato">Contato</a></li>
+</ul>
+<div class="nav-right">
+<button class="theme-toggle" id="themeToggle" aria-label="Alternar tema"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
+<div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+</div>
+</div>
+</header>
+<main class="page-parceiros">
+<section class="section">
+<div class="container">
+<div class="page-header">
+<a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> Voltar</a>
+<h1><i class="fas fa-handshake"></i> Nossos Parceiros</h1>
+<p>Conheça os empreendimentos e parceiros que fazem parte da nossa rede.</p>
+</div>
+<div id="parceirosLista" class="parceiros-grid">
+<div class="loading-spinner" style="text-align:center;padding:60px 0;">
+<div style="width:40px;height:40px;border:4px solid #333;border-top:4px solid #00E5FF;border-radius:50%;animation:spin 0.8s linear infinite;margin:0 auto 24px;"></div>
+<p style="color:#888;">Carregando parceiros...</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div id="footer-placeholder"></div>
+<script src="js/include.js?v=3"></script>
+<script>     (function() {         var container = document.getElementById('parceirosLista');         var xhr = new XMLHttpRequest();         xhr.open('GET', 'sistema/admin-api.php?action=parceiros&pass=Rodin%236691%262814%24TO', true);         xhr.onload = function() {             try {                 var res = JSON.parse(xhr.responseText);                 if (res.parceiros && res.parceiros.length > 0) {                     var html = '';                     var cats = {};                     res.parceiros.forEach(function(p) {                         var cat = p.categoria || 'geral';                         if (!cats[cat]) cats[cat] = [];                         cats[cat].push(p);                     });                     for (var cat in cats) {                         var label = cat.charAt(0).toUpperCase() + cat.slice(1);                         html += '<h2 class="parceiros-cat-title"><i class="fas fa-tag"></i> ' + label + '</h2>';                         html += '<div class="parceiros-grid-inner">';                         cats[cat].forEach(function(p) {                             html += '<a href="' + p.url + '" target="_blank" rel="noopener" class="parceiro-card">';                             if (p.logo) html += '<div class="parceiro-logo"><img src="' + p.logo + '" alt="' + p.nome + '" loading="lazy"></div>';                             else html += '<div class="parceiro-logo parceiro-logo-placeholder"><i class="fas fa-globe"></i></div>';                             html += '<div class="parceiro-info">';                             html += '<h3>' + p.nome + '</h3>';                             if (p.descrição) html += '<p>' + p.descrição + '</p>';                             html += '<span class="parceiro-link"><i class="fas fa-external-link-alt"></i> Visitar site</span>';                             html += '</div></a>';                         });                         html += '</div>';                     }                     container.innerHTML = html;                 } else {                     container.innerHTML = '<div class="vazio" style="text-align:center;padding:60px 0;color:#888;"><i class="fas fa-info-circle" style="font-size:2rem;margin-bottom:12px;display:block;"></i><p>Nenhum parceiro cadastrado ainda.</p></div>';                 }             } catch(e) {                 container.innerHTML = '<div class="vazio" style="text-align:center;padding:60px 0;color:#ff4444;"><i class="fas fa-exclamation-triangle" style="font-size:2rem;margin-bottom:12px;display:block;"></i><p>Erro ao carregar parceiros.</p></div>';             }         };         xhr.onerror = function() {             container.innerHTML = '<div class="vazio" style="text-align:center;padding:60px 0;color:#ff4444;"><i class="fas fa-exclamation-triangle" style="font-size:2rem;margin-bottom:12px;display:block;"></i><p>Erro de conexão.</p></div>';         };         xhr.send();     })();     </script>
+<style>     @keyframes spin { to { transform: rotate(360deg); } }     .parceiros-grid { max-width:900px; margin:0 auto; }     .parceiros-cat-title { font-size:1.2rem; color:var(--primary); margin:32px 0 16px; display:flex; align-items:center; gap:8px; }     .parceiros-grid-inner { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }     .parceiro-card { display:flex; align-items:center; gap:16px; background:var(--card-bg); border:1px solid var(--border); border-radius:12px; padding:16px; text-decoration:none; transition:all .3s; }     .parceiro-card:hover { border-color:var(--primary); transform:translateY(-2px); box-shadow:0 4px 20px rgba(0,229,255,0.1); }     .parceiro-logo { width:64px; height:64px; flex-shrink:0; border-radius:10px; overflow:hidden; background:var(--bg-secondary); display:flex; align-items:center; justify-content:center; }     .parceiro-logo img { width:100%; height:100%; object-fit:cover; }     .parceiro-logo-placeholder { font-size:1.5rem; color:var(--text-muted); }     .parceiro-info { flex:1; min-width:0; }     .parceiro-info h3 { font-size:1rem; color:var(--text); margin:0 0 4px; }     .parceiro-info p { font-size:.85rem; color:var(--text-secondary); margin:0 0 6px; line-height:1.4; }     .parceiro-link { font-size:.8rem; color:var(--primary); font-weight:600; }     </style>
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html>

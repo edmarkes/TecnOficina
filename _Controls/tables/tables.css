@@ -1,0 +1,88 @@
+/* Tabelas - TecnOficina Controls */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1a1a2e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: #12121f;
+  border-bottom: 2px solid #333;
+}
+
+.table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 700;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  padding: 14px 16px;
+  color: #bbb;
+  border-bottom: 1px solid #333;
+  font-size: 0.95rem;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: #242438;
+}
+
+.table tbody tr.active {
+  background: rgba(0, 229, 255, 0.05);
+}
+
+.table tbody tr.active td {
+  color: #e0e0e0;
+}
+
+/* Status badges em tabelas */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #666;
+  color: #fff;
+}
+
+.status-badge.active {
+  background: #4CAF50;
+}
+
+.status-badge.pending {
+  background: #FF9800;
+}
+
+.status-badge.error {
+  background: #F44336;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+  }
+
+  .table .btn {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+}

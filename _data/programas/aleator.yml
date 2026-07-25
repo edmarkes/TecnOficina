@@ -1,0 +1,56 @@
+id: aleator
+nome: Aleator
+slug: aleator
+categoria: destaque
+descricao_curta: Aplicativo Android completo para loterias, números da sorte, bolões e lembretes de sorteios.
+descricao_longa: O Aleator é um aplicativo Android completo para gerenciamento de loterias e números aleatórios. Com ele, você pode gerar números da sorte, criar e gerenciar bolões, acompanhar resultados de sorteios em tempo real e receber notificações antes do fechamento dos concursos.
+icone: fas fa-dice-d6
+cor_icone: '#FFC107'
+features:
+  - Geração de números aleatórios para loterias
+  - Acompanhamento de resultados em tempo real
+  - Criação e gerenciamento de bolões
+  - Notificações de fechamento de concursos
+  - Interface intuitiva e moderna
+download_url: https://github.com/edmarkes/TecnOficina-Programas/releases/download/v1.0.0-beta/Aleator.apk
+versao: v1.0.0-beta
+trial: true
+tipo_preco: planos
+preco_exibe: A partir de R$ 12
+preco_label: / licença por período
+preco_valor: 12
+whatsapp_text: Olá! Gostaria de saber mais sobre os planos do Aleator
+pagina: pages/aleator.html
+planos:
+  - id: 30d
+    nome: 30 Dias
+    preco: 12
+    periodo: experimente por 1 mês
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o Aleator - Plano de 30 dias (R$12)
+  - id: 90d
+    nome: 90 Dias
+    preco: 32
+    periodo: economize R$ 4
+    economia: 4
+    destaque: true
+    whatsapp_text: Olá! Gostaria de adquirir o Aleator - Plano de 90 dias (R$32)
+  - id: 180d
+    nome: 180 Dias
+    preco: 61
+    periodo: 6 meses - economize R$ 11
+    economia: 11
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o Aleator - Plano de 180 dias (R$61)
+  - id: 360d
+    nome: 360 Dias
+    preco: 108
+    periodo: 1 ano - economize R$ 36
+    economia: 36
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o Aleator - Plano de 360 dias (R$108)
+bulk_discount:
+  enabled: true
+  starting_discount: 0.10
+  increment: 0.02
+  max_discount: 0.20

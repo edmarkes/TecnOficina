@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="description" content="Entre ou cadastre-se na TecnOficina para baixar programas e acessar conteúdos exclusivos.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.png">
+<title>Entrar — TecnOficina</title>
+<meta property="og:title" content="Entrar — TecnOficina">
+<meta property="og:description" content="Entre ou cadastre-se na TecnOficina para baixar programas e acessar conteúdos exclusivos.">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta property="og:url" content="https://tecnoficina.com.br/login.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Entrar — TecnOficina">
+<meta name="twitter:description" content="Entre ou cadastre-se na TecnOficina para baixar programas e acessar conteúdos exclusivos.">
+<meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
+
+<script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="css/style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<header class="navbar">
+<div class="container">
+<a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li>
+<li><a href="loja.html">Loja</a></li>
+<li><a href="index.html#contato">Contato</a></li>
+<li><a href="login.html">Entrar</a></li>
+                <li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
+<li class="nav-footer-link"><a href="/clube-membros.html">Membros</a></li>
+<li class="nav-footer-link"><a href="/doar.html">Doações</a></li>
+<li class="nav-footer-link"><a href="/avaliacoes.html">Avaliações</a></li>
+<li class="nav-footer-link"><a href="/parceiros.html">Parceiros</a></li>
+<li class="nav-footer-link"><a href="forum.html">Fórum</a></li>
+<li class="nav-footer-link"><a href="depoimento.html">Depoimentos</a></li>
+<li class="nav-footer-link"><a href="/#contato">Contato</a></li>
+</ul>
+<div class="nav-right">
+<button class="theme-toggle" id="themeToggle" aria-label="Alternar tema"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
+<div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+</div>
+</div>
+</header>
+<main class="auth-page">
+<div class="auth-container">
+<div style="text-align:left;margin-bottom:4px;"><a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> Voltar</a></div>
+<div class="auth-tabs">
+<button class="auth-tab active" data-tab="login">Entrar</button>
+<button class="auth-tab" data-tab="register">Cadastrar</button>
+</div>
+<div class="auth-forms">
+<!-- LOGIN -->
+<div class="auth-form active" id="formLogin">
+<div class="auth-header">
+<div class="auth-icon"><i class="fas fa-sign-in-alt"></i></div>
+<h2>Bem-vindo de volta</h2>
+<p>Entre com sua conta para baixar programas e gerenciar seu perfil.</p>
+</div>
+<div class="auth-error" id="loginErro"></div>
+<div class="auth-group">
+<label for="loginEmail">E-mail</label>
+<input type="email" id="loginEmail" placeholder="seu@email.com" autocomplete="email" required />
+</div>
+<div class="auth-group">
+<label for="loginSenha">Senha</label>
+<input type="password" id="loginSenha" placeholder="Sua senha" autocomplete="current-password" required />
+</div>
+<div class="auth-row">
+<label class="auth-checkbox">
+<input type="checkbox" id="loginLembrar" checked />
+<span>Lembrar-me</span>
+</label>
+<a href="#" class="auth-link" id="loginEsqueci">Esqueci a senha</a>
+</div>
+<button class="auth-btn" id="btnLogin"><i class="fas fa-arrow-right"></i> Entrar</button>
+<p class="auth-footer-text">Ainda não tem conta? <a href="#" id="loginIrCadastro">Cadastre-se</a></p>
+</div>
+<!-- CADASTRO -->
+<div class="auth-form" id="formCadastro">
+<div class="auth-header">
+<div class="auth-icon"><i class="fas fa-user-plus"></i></div>
+<h2>Criar conta</h2>
+<p>Cadastre-se para baixar programas e ter acesso a conteúdos exclusivos.</p>
+</div>
+<div class="auth-error" id="cadastroErro"></div>
+<div class="auth-group">
+<label for="cadNome">Nome completo</label>
+<input type="text" id="cadNome" placeholder="Seu nome" required />
+</div>
+<div class="auth-group">
+<label for="cadEmail">E-mail</label>
+<input type="email" id="cadEmail" placeholder="seu@email.com" autocomplete="email" required />
+</div>
+<div class="auth-group">
+<label for="cadSenha">Senha (mín. 6 caracteres)</label>
+<input type="password" id="cadSenha" placeholder="Sua senha" autocomplete="new-password" required />
+</div>
+<div class="auth-group">
+<label for="cadConfirma">Confirmar senha</label>
+<input type="password" id="cadConfirma" placeholder="Repita a senha" autocomplete="new-password" required />
+</div>
+<label class="auth-checkbox" style="margin-bottom:20px;">
+<input type="checkbox" id="cadNewsletter" checked />
+<span>Quero receber novidades e lançamentos por e-mail</span>
+</label>
+<button class="auth-btn" id="btnCadastro"><i class="fas fa-user-plus"></i> Criar conta</button>
+<p class="auth-footer-text">Já tem conta? <a href="#" id="cadIrLogin">Faça login</a></p>
+</div>
+<!-- RECUPERAR SENHA -->
+<div class="auth-form" id="formRecuperar">
+<div class="auth-header">
+<div class="auth-icon"><i class="fas fa-key"></i></div>
+<h2>Recuperar senha</h2>
+<p>Digite seu e-mail e enviaremos um link para redefinir sua senha.</p>
+</div>
+<div class="auth-error" id="recuperarErro"></div>
+<div class="auth-success" id="recuperarSucesso"></div>
+<div class="auth-group">
+<label for="recEmail">E-mail cadastrado</label>
+<input type="email" id="recEmail" placeholder="seu@email.com" autocomplete="email" required />
+</div>
+<button class="auth-btn" id="btnRecuperar"><i class="fas fa-paper-plane"></i> Enviar link</button>
+<p class="auth-footer-text"><a href="#" id="recVoltar">Voltar ao login</a></p>
+</div>
+</div>
+</div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="js/auth.js"></script>
+<script>     (function () {         var $ = function (id) { return document.getElementById(id); };          function mostrarErro(el, msg) { if (el) { el.textContent = msg; el.style.display = 'block'; } }         function limparErro(el) { if (el) { el.textContent = ''; el.style.display = 'none'; } }          function toast(msg, tipo) {             var t = $('toast');             if (!t) return;             t.textContent = msg;             t.className = 'toast show toast-' + (tipo || 'info');             clearTimeout(t._timer);             t._timer = setTimeout(function () { t.classList.remove('show'); }, 4000);         }          // -- Abas ---------------------------------------------         var tabs = document.querySelectorAll('.auth-tab');         var forms = {             login: $('formLogin'),             register: $('formCadastro'),             recuperar: $('formRecuperar')         };          function mostrarAba(nome) {             tabs.forEach(function (t) { t.classList.toggle('active', t.dataset.tab === nome); });             Object.keys(forms).forEach(function (k) { forms[k].classList.toggle('active', k === nome); });             limparErro($('loginErro'));             limparErro($('cadastroErro'));             limparErro($('recuperarErro'));             var succ = $('recuperarSucesso');             if (succ) { succ.style.display = 'none'; succ.textContent = ''; }         }          tabs.forEach(function (t) {             t.addEventListener('click', function () { mostrarAba(t.dataset.tab); });         });          $('loginIrCadastro').addEventListener('click', function (e) { e.preventDefault(); mostrarAba('register'); });         $('cadIrLogin').addEventListener('click', function (e) { e.preventDefault(); mostrarAba('login'); });         $('loginEsqueci').addEventListener('click', function (e) { e.preventDefault(); mostrarAba('recuperar'); });         $('recVoltar').addEventListener('click', function (e) { e.preventDefault(); mostrarAba('login'); });          // -- Login --------------------------------------------         function fazerLogin() {             var email = $('loginEmail').value.trim();             var senha = $('loginSenha').value;             var lembrar = $('loginLembrar').checked;             var errEl = $('loginErro');             limparErro(errEl);             if (!email) { mostrarErro(errEl, 'Informe seu e-mail.'); return; }             if (!senha) { mostrarErro(errEl, 'Informe sua senha.'); return; }             var btn = $('btnLogin');             btn.disabled = true;             btn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Entrando...';             Auth.login(email, senha, lembrar, function (res) {                 btn.disabled = false;                 btn.innerHTML = '<i class="fas fa-arrow-right"></i> Entrar';                 if (res.success) {                     toast('Login realizado! Redirecionando...', 'success');                     setTimeout(function () { window.location.href = 'minha-conta.html'; }, 800);                 } else if (res.error && res.error.indexOf('não possui senha') !== -1) {                     mostrarErro(errEl, res.error);                     errEl.style.background = 'rgba(255,193,7,0.1)';                     errEl.style.border = '1px solid #FFC107';                     errEl.style.color = '#FFC107';                     // Sugerir cadastro                     var irCad = document.createElement('p');                     irCad.style.marginTop = '12px';                     irCad.innerHTML = '<a href="#" id="irCadastrarAgora" style="color:#00E5FF;">Ir para cadastro &rarr;</a>';                     var existente = document.getElementById('irCadastrarAgora');                     if (!existente) errEl.parentNode.insertBefore(irCad, errEl.nextSibling);                     setTimeout(function() {                         var el = document.getElementById('irCadastrarAgora');                         if (el) el.addEventListener('click', function(e) {                             e.preventDefault();                             mostrarAba('register');                             $('cadEmail').value = $('loginEmail').value.trim();                         });                     }, 0);                 } else if (res.error && res.error.indexOf('E-mail não verificado') !== -1) {                     mostrarErro(errEl, res.error);                     errEl.style.background = 'rgba(255,68,68,0.1)';                     errEl.style.border = '1px solid #ff4444';                     errEl.style.color = '#ff4444';                     var email = $('loginEmail').value.trim();                     var reenviarBtn = document.createElement('button');                     reenviarBtn.id = 'btnReenviar';                     reenviarBtn.className = 'auth-btn';                     reenviarBtn.style.marginTop = '12px';                     reenviarBtn.style.background = 'transparent';                     reenviarBtn.style.border = '2px solid #00E5FF';                     reenviarBtn.style.color = '#00E5FF';                     reenviarBtn.innerHTML = '<i class="fas fa-envelope"></i> Reenviar link de confirmação';                     reenviarBtn.onclick = function () {                         reenviarBtn.disabled = true;                         reenviarBtn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Enviando...';                         var xhr = new XMLHttpRequest();                         xhr.open('POST', 'sistema/auth.php?action=reenviar_verificacao', true);                         xhr.setRequestHeader('Content-Type', 'application/json');                         xhr.onload = function () {                             reenviarBtn.disabled = false;                             try { var r = JSON.parse(xhr.responseText); toast(r.message || 'Link reenviado!', 'success'); reenviarBtn.innerHTML = '<i class="fas fa-check"></i> Link reenviado!'; } catch (e) { toast('Erro de conexão.', 'error'); reenviarBtn.innerHTML = '<i class="fas fa-envelope"></i> Reenviar link'; }                         };                         xhr.onerror = function () { reenviarBtn.disabled = false; reenviarBtn.innerHTML = '<i class="fas fa-envelope"></i> Reenviar link'; toast('Erro de conexão.', 'error'); };                         xhr.send(JSON.stringify({ email: email }));                     };                     var existente = document.getElementById('btnReenviar');                     if (!existente) errEl.parentNode.insertBefore(reenviarBtn, errEl.nextSibling);                 } else {                     mostrarErro(errEl, res.error || 'Erro ao fazer login.');                 }             });         }          $('btnLogin').addEventListener('click', fazerLogin);         $('loginSenha').addEventListener('keydown', function (e) { if (e.key === 'Enter') fazerLogin(); });         $('loginEmail').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('loginSenha').focus(); });          // -- Cadastro -----------------------------------------         function fazerCadastro() {             var nome = $('cadNome').value.trim();             var email = $('cadEmail').value.trim();             var senha = $('cadSenha').value;             var confirma = $('cadConfirma').value;             var news = $('cadNewsletter').checked;             var errEl = $('cadastroErro');             limparErro(errEl);             if (!nome) { mostrarErro(errEl, 'Informe seu nome completo.'); return; }             if (!email) { mostrarErro(errEl, 'Informe seu e-mail.'); return; }             if (senha.length < 6) { mostrarErro(errEl, 'A senha deve ter no mínimo 6 caracteres.'); return; }             if (senha !== confirma) { mostrarErro(errEl, 'As senhas não conferem.'); return; }             var btn = $('btnCadastro');             btn.disabled = true;             btn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Cadastrando...';             Auth.register(nome, email, senha, news, function (res) {                 btn.disabled = false;                 btn.innerHTML = '<i class="fas fa-user-plus"></i> Criar conta';                 if (res.success) {                     toast(res.message || 'Cadastro realizado!', 'success');                     mostrarAba('login');                     document.querySelector('.auth-tab[data-tab="login"]').textContent = 'Entrar';                     mostrarErro($('loginErro'), '? Cadastro realizado! Verifique seu e-mail e clique no link de confirmação antes de fazer login.');                     $('loginErro').style.background = 'rgba(0,229,255,0.1)';                     $('loginErro').style.border = '1px solid #00E5FF';                     $('loginErro').style.color = '#00E5FF';                 } else {                     mostrarErro(errEl, res.error || 'Erro ao cadastrar.');                 }             });         }          $('btnCadastro').addEventListener('click', fazerCadastro);         $('cadConfirma').addEventListener('keydown', function (e) { if (e.key === 'Enter') fazerCadastro(); });          // -- Recuperar senha ----------------------------------         function recuperarSenha() {             var email = $('recEmail').value.trim();             var errEl = $('recuperarErro');             var succEl = $('recuperarSucesso');             limparErro(errEl);             succEl.style.display = 'none';             succEl.textContent = '';             if (!email) { mostrarErro(errEl, 'Informe seu e-mail.'); return; }             var btn = $('btnRecuperar');             btn.disabled = true;             btn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Enviando...';             var xhr = new XMLHttpRequest();             xhr.open('POST', 'sistema/auth.php?action=recuperar', true);             xhr.setRequestHeader('Content-Type', 'application/json');             xhr.onload = function () {                 btn.disabled = false;                 btn.innerHTML = '<i class="fas fa-paper-plane"></i> Enviar link';                 try { var res = JSON.parse(xhr.responseText); if (res.success) { succEl.textContent = res.message; succEl.style.display = 'block'; } else { mostrarErro(errEl, res.error); } } catch (e) { mostrarErro(errEl, 'Erro de conexão.'); }             };             xhr.onerror = function () { btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> Enviar link'; mostrarErro(errEl, 'Erro de conexão.'); };             xhr.send(JSON.stringify({ email: email }));         }          $('btnRecuperar').addEventListener('click', recuperarSenha);         $('recEmail').addEventListener('keydown', function (e) { if (e.key === 'Enter') recuperarSenha(); });          // -- Menu toggle --------------------------------------         $('menuToggle').addEventListener('click', function () {             document.getElementById('navMenu').classList.toggle('active');         });         $('themeToggle').addEventListener('click', function () {             var html = document.documentElement;             var theme = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';             html.setAttribute('data-theme', theme);             localStorage.setItem('tecnoficina-theme', theme);         });     })();     </script>
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html> 

@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cards - Componentes TecnOficina</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="cards.css">
+<style>body { font-family: Inter, sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 20px; } .container { max-width: 1000px; margin: 0 auto; } h1 { color: #00E5FF; margin-bottom: 20px; } .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<div class="container">
+  <h1><i class="fas fa-object-group"></i> Componente: Cards</h1>
+
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-header">Card Básico</div>
+      <div class="card-body">Conteúdo do card com informações genéricas e fácil de usar.</div>
+      <div class="card-footer"><small>Footer do card</small></div>
+    </div>
+
+    <div class="card card-highlight">
+      <div class="card-header"><i class="fas fa-star"></i> Card Premium</div>
+      <div class="card-body">Card destacado com borda especial para conteúdo importante.</div>
+      <div class="card-footer"><button class="btn btn-sm btn-primary">Saiba mais</button></div>
+    </div>
+
+    <div class="card card-success">
+      <div class="card-header"><i class="fas fa-check-circle"></i> Sucesso</div>
+      <div class="card-body">Card com tema de sucesso para mostrar confirmações.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

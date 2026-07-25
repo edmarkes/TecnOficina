@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Badges - Componentes TecnOficina</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Inter, sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 20px; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  h1 { color: #00E5FF; margin-bottom: 30px; }
+  .section { margin-bottom: 40px; }
+  .section h2 { font-size: 1.2rem; margin-bottom: 15px; color: #aaa; border-bottom: 1px solid #333; padding-bottom: 10px; }
+  .badges-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
+  pre { background: #1a1a2e; padding: 15px; border-radius: 8px; overflow-x: auto; border: 1px solid #333; margin-top: 10px; }
+  code { color: #00E5FF; font-size: 0.85rem; }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="badges.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<div class="container">
+  <h1><i class="fas fa-tag"></i> Componente: Badges</h1>
+
+  <div class="section">
+    <h2>Badges de Status</h2>
+    <div class="badges-grid">
+      <span class="badge badge-free">Gratuito</span>
+      <span class="badge badge-member">Membro</span>
+      <span class="badge badge-beta">Beta</span>
+      <span class="badge badge-premium">Premium</span>
+    </div>
+    <pre><code>&lt;span class="badge badge-free"&gt;Gratuito&lt;/span&gt;
+&lt;span class="badge badge-premium"&gt;Premium&lt;/span&gt;</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>Badges de Hierarquia</h2>
+    <div class="badges-grid">
+      <span class="badge badge-contribuidor"><i class="fas fa-star"></i> Contribuidor</span>
+      <span class="badge badge-moderador"><i class="fas fa-shield"></i> Moderador</span>
+      <span class="badge badge-admin"><i class="fas fa-crown"></i> Admin</span>
+      <span class="badge badge-verificado"><i class="fas fa-check-circle"></i> Verificado</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Badges Tamanhos</h2>
+    <div class="badges-grid">
+      <span class="badge badge-sm badge-free">Pequeno</span>
+      <span class="badge badge-free">Normal</span>
+      <span class="badge badge-lg badge-free">Grande</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Badges com Ícone</h2>
+    <div class="badges-grid">
+      <span class="badge badge-free"><i class="fas fa-free"></i> Livre</span>
+      <span class="badge badge-member"><i class="fas fa-crown"></i> Membro</span>
+      <span class="badge badge-premium"><i class="fas fa-sparkles"></i> Premium</span>
+      <span class="badge badge-beta"><i class="fas fa-flask"></i> Beta</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Código para Copiar</h2>
+    <pre><code>&lt;!-- Badge Status --&gt;
+&lt;span class="badge badge-free"&gt;Gratuito&lt;/span&gt;
+&lt;span class="badge badge-premium"&gt;Premium&lt;/span&gt;
+
+&lt;!-- Badge Hierarquia --&gt;
+&lt;span class="badge badge-contribuidor"&gt;
+  &lt;i class="fas fa-star"&gt;&lt;/i&gt; Contribuidor
+&lt;/span&gt;
+
+&lt;!-- Badge Verificado --&gt;
+&lt;span class="badge badge-verificado"&gt;
+  &lt;i class="fas fa-check-circle"&gt;&lt;/i&gt; Verificado
+&lt;/span&gt;</code></pre>
+  </div>
+
+</div>
+</body>
+</html>

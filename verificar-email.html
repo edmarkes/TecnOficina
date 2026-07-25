@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<title>E-mail Confirmado — TecnOficina</title>
+<meta property="og:title" content="E-mail Confirmado — TecnOficina">
+<meta property="og:description" content="TecnOficina - Soluções inteligentes em tecnologia.">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta property="og:url" content="https://tecnoficina.com.br/verificar-email.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="E-mail Confirmado — TecnOficina">
+<meta name="twitter:description" content="TecnOficina - Soluções inteligentes em tecnologia.">
+<meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
+
+<link rel="stylesheet" href="/css/style.css?v=12">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<main class="auth-container">
+<div style="max-width:440px;margin:0 auto 12px;width:100%;"><a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> Voltar</a></div>
+<div class="auth-card" style="text-align:center;padding:48px 32px;">
+<div id="status-content">
+<div id="loading-msg">
+<div class="spinner" style="width:40px;height:40px;border:4px solid #333;border-top:4px solid #00E5FF;border-radius:50%;animation:spin 0.8s linear infinite;margin:0 auto 24px;"></div>
+<p style="color:#999;">Verificando seu e-mail...</p>
+</div>
+</div>
+<p style="color:#666;margin-top:24px;">
+<a href="/login.html" style="color:#00E5FF;">Ir para o login</a>
+</p>
+</div>
+</main>
+<div id="footer-placeholder"></div>
+<script src="/js/include.js?v=3"></script>
+<script>     (function() {         const params = new URLSearchParams(window.location.search);         const status = params.get('status');         const container = document.getElementById('status-content');          function show(msg, icon, success) {             container.innerHTML = `                 <div style="font-size:64px;margin-bottom:16px;">${icon}</div>
+<h2 style="color:${success ? '#00E5FF' : '#ff4444'};margin:0 0 12px;">${success ? 'E-mail Confirmado!' : 'Link Inválido'}</h2>
+<p style="color:#666;line-height:1.6;">${msg}</p>             `;         }          if (status === 'sucesso') {             show('Sua conta foi ativada com sucesso! Agora você pode fazer login e baixar nossos programas.', '&#10003;', true);         } else if (status === 'ja_verificado') {             show('Este e-mail já foi verificado anteriormente. Faça login para continuar.', '&#10003;', true);         } else {             show('Link inválido ou expirado. Solicite um novo link de verificação na página de login.', '&#10007;', false);         }     })();     </script>
+<style>     @keyframes spin { to { transform: rotate(360deg); } }     </style>
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html> 

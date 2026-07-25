@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" width="440" height="120">
+  <defs>
+    <!-- Gradiente principal do ícone -->
+    <linearGradient id="gradIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0097A7"/>
+    </linearGradient>
+    
+    <!-- Gradiente da palavra Oficina -->
+    <linearGradient id="gradOficina" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#26C6DA"/>
+      <stop offset="100%" stop-color="#00ACC1"/>
+    </linearGradient>
+    
+    <!-- Brilho interno -->
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gradiente do fundo do chip -->
+    <linearGradient id="chipBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2a35"/>
+      <stop offset="100%" stop-color="#0d1820"/>
+    </linearGradient>
+
+    <!-- Filtro de brilho -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fundo do ícone (hexagonal) -->
+  <g transform="translate(18, 10)">
+    <!-- Hexágono externo -->
+    <polygon points="60,0 112,32 112,88 60,120 8,88 8,32" 
+             fill="url(#chipBg)" 
+             stroke="url(#gradIcon)" 
+             stroke-width="2.5"
+             stroke-linejoin="round"/>
+    
+    <!-- Hexágono interno (borda dupla) -->
+    <polygon points="60,12 101,38 101,82 60,108 19,82 19,38" 
+             fill="none" 
+             stroke="rgba(0,229,255,0.15)" 
+             stroke-width="1"/>
+
+    <!-- Brilho central -->
+    <circle cx="60" cy="60" r="35" fill="url(#coreGlow)"/>
+
+    <!-- ===== CIRCUIT TRACES (trilhas de circuito) ===== -->
+    
+    <!-- Trilha 1: Centro → canto superior direito -->
+    <path d="M 85 35 L 85 28 L 95 28" 
+          stroke="#00E5FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="95" cy="28" r="2.5" fill="#00E5FF"/>
+    
+    <!-- Trilha 2: Centro → direita -->
+    <path d="M 90 50 L 97 50 L 97 60 L 104 60" 
+          stroke="#00E5FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="104" cy="60" r="2.5" fill="#00E5FF"/>
+
+    <!-- Trilha 3: Centro → canto inferior direito -->
+    <path d="M 85 85 L 85 92 L 95 92" 
+          stroke="#00ACC1" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="95" cy="92" r="2.5" fill="#00ACC1"/>
+
+    <!-- Trilha 4: Centro → inferior -->
+    <path d="M 60 90 L 60 98 L 50 98 L 50 105" 
+          stroke="#00ACC1" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="50" cy="105" r="2.5" fill="#00ACC1"/>
+
+    <!-- Trilha 5: Centro → canto inferior esquerdo -->
+    <path d="M 35 85 L 35 92 L 25 92" 
+          stroke="#00ACC1" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="25" cy="92" r="2.5" fill="#00ACC1"/>
+
+    <!-- Trilha 6: Centro → esquerda -->
+    <path d="M 30 50 L 23 50 L 23 40 L 16 40" 
+          stroke="#00E5FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="16" cy="40" r="2.5" fill="#00E5FF"/>
+
+    <!-- Trilha 7: Centro → canto superior esquerdo -->
+    <path d="M 35 35 L 28 35 L 28 28 L 25 28" 
+          stroke="#00E5FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="25" cy="28" r="2.5" fill="#00E5FF"/>
+
+    <!-- Trilha 8: Centro → superior -->
+    <path d="M 60 30 L 60 25 L 70 25 L 70 18" 
+          stroke="#00E5FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="70" cy="18" r="2.5" fill="#00E5FF"/>
+
+    <!-- ===== PROCESSOR CORE (núcleo do processador) ===== -->
+    
+    <!-- Quadrado central principal -->
+    <rect x="42" y="42" width="36" height="36" rx="4" ry="4" 
+          fill="rgba(0,229,255,0.08)" 
+          stroke="#00E5FF" 
+          stroke-width="1.5"/>
+    
+    <!-- Detalhe interno: quadrado menor -->
+    <rect x="50" y="50" width="20" height="20" rx="2" ry="2" 
+          fill="none" 
+          stroke="rgba(0,229,255,0.3)" 
+          stroke-width="1"/>
+
+    <!-- Ponto central -->
+    <circle cx="60" cy="60" r="3" fill="#00E5FF" filter="url(#glow)"/>
+
+    <!-- ===== SUB-TRACES (trilhas secundárias mais sutis) ===== -->
+    <path d="M 50 42 L 50 35" stroke="rgba(0,229,255,0.2)" stroke-width="1" fill="none"/>
+    <path d="M 70 42 L 70 35" stroke="rgba(0,229,255,0.2)" stroke-width="1" fill="none"/>
+    <path d="M 42 50 L 35 50" stroke="rgba(0,229,255,0.2)" stroke-width="1" fill="none"/>
+    <path d="M 42 70 L 35 70" stroke="rgba(0,229,255,0.2)" stroke-width="1" fill="none"/>
+  </g>
+
+  <!-- ===== TYPOGRAPHY ===== -->
+  <g transform="translate(148, 38)">
+    <!-- Sombra sutil -->
+    <text x="0" y="0" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="48" font-weight="800" 
+          fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="1" transform="translate(2, 2)">
+      <tspan>Tecn</tspan><tspan>Oficina</tspan>
+    </text>
+    
+    <!-- Texto principal -->
+    <text x="0" y="0" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">
+      <tspan fill="#F0F0F0">Tecn</tspan><tspan fill="url(#gradOficina)">Oficina</tspan>
+    </text>
+    
+    <!-- Slogan -->
+    <text x="2" y="28" font-family="'Inter',Arial,sans-serif" font-size="11" font-weight="500" 
+          fill="#555555" letter-spacing="4">
+      TECNOLOGIA &amp; INOVAÇÃO
+    </text>
+    
+    <!-- Linha decorativa abaixo do slogan -->
+    <line x1="2" y1="36" x2="120" y2="36" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+  </g>
+</svg>

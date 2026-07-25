@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modais - Componentes TecnOficina</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="modals.css">
+<style>body { font-family: Inter, sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 20px; } .container { max-width: 600px; margin: 0 auto; } h1 { color: #00E5FF; margin-bottom: 20px; } .btn { display: inline-block; padding: 10px 16px; background: #00E5FF; color: #000; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; margin-bottom: 20px; }</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<div class="container">
+  <h1><i class="fas fa-window-maximize"></i> Componente: Modais</h1>
+
+  <button class="btn" onclick="document.getElementById('modal1').classList.add('active')">
+    Abrir Modal Básico
+  </button>
+
+  <button class="btn" onclick="document.getElementById('modal2').classList.add('active')">
+    Abrir Modal Confirmação
+  </button>
+
+  <!-- Modal 1: Básico -->
+  <div class="modal" id="modal1">
+    <div class="modal-overlay" onclick="this.parentElement.classList.remove('active')"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Modal Básico</h2>
+        <button class="modal-close" onclick="this.closest('.modal').classList.remove('active')">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>Conteúdo do modal. Pode ter texto, formulários, imagens, etc.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" onclick="this.closest('.modal').classList.remove('active')">Fechar</button>
+        <button class="btn">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Confirmação -->
+  <div class="modal" id="modal2">
+    <div class="modal-overlay" onclick="this.parentElement.classList.remove('active')"></div>
+    <div class="modal-content modal-sm">
+      <div class="modal-header">
+        <h2><i class="fas fa-exclamation-circle"></i> Confirmação</h2>
+        <button class="modal-close" onclick="this.closest('.modal').classList.remove('active')">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>Tem certeza que deseja continuar?</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" onclick="this.closest('.modal').classList.remove('active')">Cancelar</button>
+        <button class="btn" style="background: #F44336;">Deletar</button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

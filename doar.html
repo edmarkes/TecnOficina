@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="description" content="Apoie a TecnOficina com uma doação via PIX. Sua contribuição mantém os projetos gratuitos.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.png">
+<title>Doar — TecnOficina</title>
+<meta property="og:title" content="Doar — TecnOficina">
+<meta property="og:description" content="Apoie a TecnOficina com uma doação via PIX. Sua contribuição mantém os projetos gratuitos.">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta property="og:url" content="https://tecnoficina.com.br/doar.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Doar — TecnOficina">
+<meta name="twitter:description" content="Apoie a TecnOficina com uma doação via PIX. Sua contribuição mantém os projetos gratuitos.">
+<meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
+
+<script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="css/style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<header class="navbar">
+<div class="container">
+<a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li>
+<li><a href="loja.html">Loja</a></li>
+<li><a href="index.html#contato">Contato</a></li>
+<li><a href="login.html">Entrar</a></li>
+                <li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
+<li class="nav-footer-link"><a href="/clube-membros.html">Membros</a></li>
+<li class="nav-footer-link"><a href="/doar.html">Doações</a></li>
+<li class="nav-footer-link"><a href="/avaliacoes.html">Avaliações</a></li>
+<li class="nav-footer-link"><a href="/parceiros.html">Parceiros</a></li>
+<li class="nav-footer-link"><a href="forum.html">Fórum</a></li>
+<li class="nav-footer-link"><a href="depoimento.html">Depoimentos</a></li>
+<li class="nav-footer-link"><a href="/#contato">Contato</a></li>
+</ul>
+<div class="nav-right">
+<button class="theme-toggle" id="themeToggle" aria-label="Alternar tema"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
+<div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+</div>
+</div>
+</header>
+<main class="page-doar">
+<div class="container">
+<div class="page-header">
+<a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> Voltar</a>
+<h1><i class="fas fa-heart" style="color:var(--danger);"></i> Apoie a TecnOficina</h1>
+<p>Sua contribuição voluntária mantém os programas gratuitos e o projeto em constante evolução.</p>
+</div>
+<div class="doar-grid">
+<div class="doar-card doar-card-main">
+<h2>Faça sua doação</h2>
+<p style="color:var(--text-secondary);margin-bottom:24px;">Escolha um valor ou digite o quanto deseja contribuir:</p>
+<div class="doar-valores" id="doarValores">
+<button class="doar-valor-btn" data-valor="10">R$ 10</button>
+<button class="doar-valor-btn" data-valor="25">R$ 25</button>
+<button class="doar-valor-btn active" data-valor="50">R$ 50</button>
+<button class="doar-valor-btn" data-valor="100">R$ 100</button>
+<button class="doar-valor-btn" data-valor="0">Outro valor</button>
+</div>
+<div class="auth-group" id="doarOutroGrupo" style="display:none;">
+<label>Valor personalizado (R$)</label>
+<input type="number" id="doarOutroValor" min="1" step="1" placeholder="Ex: 75" />
+</div>
+<div class="doar-rec">
+<label class="auth-checkbox">
+<input type="checkbox" id="doarRecorrente" />
+<span>Repetir doação todo mês (PIX programado)</span>
+</label>
+</div>
+<button class="auth-btn" id="btnDoarGerar" style="margin-top:8px;">
+<i class="fas fa-qrcode"></i> Gerar PIX para doação                     </button>
+<div class="doar-pix-area" id="doarPixArea" style="display:none;">
+<div class="doar-pix-box">
+<div class="doar-pix-icon"><i class="fas fa-check-circle"></i></div>
+<h3>Doação registrada!</h3>
+<p style="color:var(--text-secondary);font-size:0.9rem;">Faça o PIX usando a chave abaixo:</p>
+<div class="doar-chave">
+<span id="doarPixChave">26810482000139</span>
+<button class="btn btn-sm" id="btnCopiarChave"><i class="fas fa-copy"></i> Copiar</button>
+</div>
+<p style="font-size:0.85rem;color:var(--text-muted);">Chave PIX — CNPJ</p>
+<p style="font-size:0.85rem;color:var(--text-muted);">Titular: Eduardo Marques Pereira</p>
+<p style="font-size:0.85rem;color:var(--text-muted);">Banco: Inter Empresas (Ag 0001, CC 5457628-8)</p>
+<p id="doarPixValorMsg" style="font-weight:600;margin-top:8px;"></p>
+<p id="doarRecorrenteMsg" style="font-size:0.85rem;color:var(--primary);margin-top:4px;"></p>
+<div style="margin-top:20px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+<button class="btn btn-outline" id="btnDoarNovamente" style="flex:1;min-width:120px;"><i class="fas fa-redo"></i> Nova doação</button>
+<a href="index.html" class="btn btn-primary" style="flex:1;min-width:120px;"><i class="fas fa-check"></i> Finalizar</a>
+</div>
+</div>
+</div>
+</div>
+<div class="doar-side">
+<div class="doar-card">
+<h3><i class="fas fa-question-circle"></i> Como funciona</h3>
+<ol class="doar-passos">
+<li>Escolha o valor da doação</li>
+<li>Gere a chave PIX</li>
+<li>Copie a chave e pague pelo app do seu banco</li>
+<li>Pronto! Seu apoio ajuda a manter o projeto</li>
+</ol>
+</div>
+<div class="doar-card">
+<h3><i class="fas fa-calendar-alt"></i> PIX Programado</h3>
+<p style="color:var(--text-secondary);font-size:0.9rem;">Marque "Repetir todo mês" e agende um PIX recorrente no seu banco. Sugerimos o 5º dia útil de cada mês.</p>
+</div>
+<div class="doar-card">
+<h3><i class="fas fa-star"></i> Membros</h3>
+<p style="color:var(--text-secondary);font-size:0.9rem;">Além de doar, você pode se tornar membro e ter descontos exclusivos em produtos.</p>
+<a href="clube-membros.html" class="btn btn-outline" style="margin-top:12px;width:100%;">
+<i class="fas fa-crown"></i> Ver Membros                         </a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="js/auth.js"></script>
+<script>     (function () {         var $ = function (id) { return document.getElementById(id); };         function toast(msg, tipo) {             var t = $('toast');             if (!t) return;             t.textContent = msg;             t.className = 'toast show toast-' + (tipo || 'info');             clearTimeout(t._timer);             t._timer = setTimeout(function () { t.classList.remove('show'); }, 4000);         }          var valorSelecionado = 50;          $('doarValores').addEventListener('click', function (e) {             var btn = e.target.closest('.doar-valor-btn');             if (!btn) return;             $('doarValores').querySelectorAll('.doar-valor-btn').forEach(function (b) { b.classList.remove('active'); });             btn.classList.add('active');             valorSelecionado = parseFloat(btn.dataset.valor);             if (valorSelecionado === 0) {                 $('doarOutroGrupo').style.display = 'block';                 $('doarOutroValor').focus();             } else {                 $('doarOutroGrupo').style.display = 'none';             }         });          $('doarOutroValor').addEventListener('input', function () {             var v = parseFloat(this.value);             if (v > 0) valorSelecionado = v;         });          $('btnDoarGerar').addEventListener('click', function () {             var valor = valorSelecionado;             if (valor === 0) {                 valor = parseFloat($('doarOutroValor').value);                 if (!valor || valor < 1) { toast('Informe um valor válido.', 'error'); return; }             }              var est = Auth.getEstado();             var data = { valor: valor, recorrente: $('doarRecorrente').checked ? 1 : 0 };             if (est && est.logado && est.usuario) {                 data.nome = est.usuario.nome;                 data.email = est.usuario.email;             }              var xhr = new XMLHttpRequest();             xhr.open('POST', 'sistema/auth.php?action=registrar_doacao', true);             xhr.setRequestHeader('Content-Type', 'application/json');             xhr.onload = function () {                 try {                     var res = JSON.parse(xhr.responseText);                     if (res.success) {                         $('doarPixChave').textContent = res.pix.chave;                         $('doarPixValorMsg').textContent = 'Valor: R$ ' + valor.toFixed(2).replace('.', ',');                         $('doarRecorrenteMsg').textContent = $('doarRecorrente').checked ? 'Você marcou como doação mensal — agende o PIX recorrente no seu banco.' : '';                         $('doarPixArea').style.display = 'block';                         $('btnDoarGerar').style.display = 'none';                         $('doarValores').style.display = 'none';                         $('doarOutroGrupo').style.display = 'none';                         $('doarRec').style.display = 'none';                         toast('PIX gerado! Faça o pagamento.', 'success');                     } else {                         toast(res.error || 'Erro ao gerar PIX.', 'error');                     }                 } catch (e) { toast('Erro de conexão.', 'error'); }             };             xhr.onerror = function () { toast('Erro de conexão.', 'error'); };             xhr.send(JSON.stringify(data));         });          $('btnDoarNovamente').addEventListener('click', function () {             $('doarPixArea').style.display = 'none';             $('btnDoarGerar').style.display = '';             $('doarValores').style.display = '';             $('doarRec').style.display = '';             $('doarOutroValor').value = '';             $('doarRecorrente').checked = false;             valorSelecionado = 50;             $('doarValores').querySelectorAll('.doar-valor-btn').forEach(function (b) { b.classList.remove('active'); });             var btn50 = $('doarValores').querySelector('[data-valor="50"]');             if (btn50) btn50.classList.add('active');             window.scrollTo({ top: 0, behavior: 'smooth' });         });          $('btnCopiarChave').addEventListener('click', function () {             var chave = $('doarPixChave').textContent;             if (navigator.clipboard) {                 navigator.clipboard.writeText(chave).then(function () {                     toast('Chave PIX copiada!', 'success');                 });             } else {                 var ta = document.createElement('textarea');                 ta.value = chave;                 document.body.appendChild(ta);                 ta.select();                 document.execCommand('copy');                 document.body.removeChild(ta);                 toast('Chave PIX copiada!', 'success');             }         });          // -- Menu ---------------------------------------------         $('menuToggle').addEventListener('click', function () { document.getElementById('navMenu').classList.toggle('active'); });         $('themeToggle').addEventListener('click', function () {             var html = document.documentElement;             var theme = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';             html.setAttribute('data-theme', theme);             localStorage.setItem('tecnoficina-theme', theme);         });     })();     </script>
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html> 

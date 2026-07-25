@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Botões - Componentes TecnOficina</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Inter, sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 20px; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  h1 { color: #00E5FF; margin-bottom: 30px; }
+  .section { margin-bottom: 40px; }
+  .section h2 { font-size: 1.2rem; margin-bottom: 15px; color: #aaa; border-bottom: 1px solid #333; padding-bottom: 10px; }
+  .buttons-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+  pre { background: #1a1a2e; padding: 15px; border-radius: 8px; overflow-x: auto; border: 1px solid #333; margin-top: 10px; }
+  code { color: #00E5FF; font-size: 0.85rem; }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="buttons.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<div class="container">
+  <h1><i class="fas fa-square"></i> Componente: Botões</h1>
+
+  <div class="section">
+    <h2>Botões Básicos</h2>
+    <div class="buttons-grid">
+      <button class="btn btn-primary"><i class="fas fa-check"></i> Primário</button>
+      <button class="btn btn-success"><i class="fas fa-thumbs-up"></i> Sucesso</button>
+      <button class="btn btn-warning"><i class="fas fa-exclamation"></i> Aviso</button>
+      <button class="btn btn-danger"><i class="fas fa-trash"></i> Perigo</button>
+    </div>
+    <pre><code>&lt;button class="btn btn-primary"&gt;Primário&lt;/button&gt;
+&lt;button class="btn btn-success"&gt;Sucesso&lt;/button&gt;</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>Botões com Ícone</h2>
+    <div class="buttons-grid">
+      <button class="btn btn-primary"><i class="fas fa-download"></i> Baixar</button>
+      <button class="btn btn-success"><i class="fas fa-save"></i> Salvar</button>
+      <button class="btn btn-warning"><i class="fas fa-edit"></i> Editar</button>
+      <button class="btn btn-danger"><i class="fas fa-times"></i> Cancelar</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Botões Outline</h2>
+    <div class="buttons-grid">
+      <button class="btn btn-outline"><i class="fas fa-info"></i> Info</button>
+      <button class="btn btn-outline"><i class="fas fa-arrow-left"></i> Voltar</button>
+      <button class="btn btn-outline"><i class="fas fa-share"></i> Compartilhar</button>
+      <button class="btn btn-outline"><i class="fas fa-heart"></i> Favoritar</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Estados</h2>
+    <div class="buttons-grid">
+      <button class="btn btn-primary">Normal</button>
+      <button class="btn btn-primary" disabled>Desabilitado</button>
+      <button class="btn btn-primary btn-sm">Pequeno</button>
+      <button class="btn btn-primary btn-lg">Grande</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Código para Copiar</h2>
+    <pre><code>&lt;!-- Botão Primário --&gt;
+&lt;button class="btn btn-primary"&gt;
+  &lt;i class="fas fa-check"&gt;&lt;/i&gt; Salvar
+&lt;/button&gt;
+
+&lt;!-- Botão com Ícone Apenas --&gt;
+&lt;button class="btn btn-success"&gt;
+  &lt;i class="fas fa-download"&gt;&lt;/i&gt;
+&lt;/button&gt;
+
+&lt;!-- Botão Outline --&gt;
+&lt;button class="btn btn-outline"&gt;
+  &lt;i class="fas fa-arrow-left"&gt;&lt;/i&gt; Voltar
+&lt;/button&gt;</code></pre>
+  </div>
+
+</div>
+</body>
+</html>

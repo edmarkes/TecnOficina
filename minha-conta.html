@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="description" content="Sua conta na TecnOficina — gerencie seus dados, downloads e assinatura.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.png">
+<title>Minha Conta — TecnOficina</title>
+<meta property="og:title" content="Minha Conta — TecnOficina">
+<meta property="og:description" content="Sua conta na TecnOficina — gerencie seus dados, downloads e assinatura.">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta property="og:url" content="https://tecnoficina.com.br/minha-conta.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Minha Conta — TecnOficina">
+<meta name="twitter:description" content="Sua conta na TecnOficina — gerencie seus dados, downloads e assinatura.">
+<meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
+
+<script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="css/style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<header class="navbar">
+<div class="container">
+<a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li>
+<li><a href="loja.html">Loja</a></li>
+<li><a href="index.html#contato">Contato</a></li>
+<li><a href="login.html">Entrar</a></li>
+                <li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
+<li class="nav-footer-link"><a href="/clube-membros.html">Membros</a></li>
+<li class="nav-footer-link"><a href="/doar.html">Doações</a></li>
+<li class="nav-footer-link"><a href="/avaliacoes.html">Avaliações</a></li>
+<li class="nav-footer-link"><a href="/parceiros.html">Parceiros</a></li>
+<li class="nav-footer-link"><a href="forum.html">Fórum</a></li>
+<li class="nav-footer-link"><a href="depoimento.html">Depoimentos</a></li>
+<li class="nav-footer-link"><a href="/#contato">Contato</a></li>
+</ul>
+<div class="nav-right">
+<button class="theme-toggle" id="themeToggle" aria-label="Alternar tema"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
+<div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+</div>
+</div>
+</header>
+<main class="conta-page">
+<div class="container">
+<a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> Voltar</a>
+<div class="conta-header">
+<div class="conta-avatar" id="contaAvatar">U</div>
+<div>
+<h1 id="contaNome">Carregando...</h1>
+<p id="contaEmail" class="conta-subtitle"></p>
+<span class="conta-nivel" id="contaNivel">gratuito</span>
+</div>
+</div>
+<div class="conta-grid">
+<!-- Dados pessoais -->
+<section class="conta-card">
+<h2><i class="fas fa-user"></i> Dados Pessoais</h2>
+<div class="conta-card-body" id="dadosPessoais">
+<div class="conta-field"><label>Nome</label><span id="cNome">-</span></div>
+<div class="conta-field"><label>E-mail</label><span id="cEmail">-</span></div>
+<div class="conta-field"><label>Telefone</label><span id="cTelefone">-</span></div>
+<div class="conta-field"><label>Membro desde</label><span id="cDataCadastro">-</span></div>
+<div class="conta-field"><label>Último login</label><span id="cUltimoLogin">-</span></div>
+</div>
+<button class="btn btn-outline" id="btnEditarPerfil" style="margin-top:16px;width:100%;">
+<i class="fas fa-edit"></i> Editar dados                     </button>
+</section>
+<!-- Assinatura -->
+<section class="conta-card">
+<h2><i class="fas fa-crown"></i> Membros</h2>
+<div class="conta-card-body" id="cardAssinatura">
+<div class="conta-status" id="contaStatusAssinatura">
+<i class="fas fa-star" style="color:var(--text-muted);font-size:2rem;"></i>
+<p><strong>Plano gratuito</strong></p>
+<p style="color:var(--text-secondary);font-size:0.9rem;">Você ainda não é membro.</p>
+</div>
+<a href="clube-membros.html" class="btn btn-primary" style="margin-top:16px;width:100%;">
+<i class="fas fa-crown"></i> Ver planos de assinatura                         </a>
+</div>
+</section>
+<!-- Doações -->
+<section class="conta-card">
+<h2><i class="fas fa-heart"></i> Doações</h2>
+<div class="conta-card-body">
+<p style="color:var(--text-secondary);">Total doado: <strong id="cTotalDoacoes">R$ 0,00</strong></p>
+<p style="color:var(--text-secondary);font-size:0.85rem;">Seu apoio mantém os projetos gratuitos.</p>
+<a href="doar.html" class="btn btn-outline" style="margin-top:16px;width:100%;">
+<i class="fas fa-heart"></i> Fazer doação                         </a>
+</div>
+</section>
+<!-- Indicações --> <section class="conta-card conta-card-full"> <h2><i class="fas fa-share-nodes"></i> Minhas Indicações</h2> <div class="conta-card-body" id="meuRef"> <div style="background:var(--bg-secondary);padding:20px;border-radius:8px;margin-bottom:15px;"> <p style="font-weight:600;margin-bottom:8px;">Seu Link de Referência:</p> <div style="display:flex;gap:8px;align-items:center;"> <input id="refLink" type="text" value="" readonly style="flex:1;padding:10px;background:var(--bg-input);border:1px solid var(--border-color);border-radius:6px;color:var(--text-primary);font-family:monospace;font-size:0.85rem;"> <button class="btn btn-primary" id="btnCopiarRef"><i class="fas fa-copy"></i></button> </div> </div> <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px;"> <div style="background:var(--bg-card);padding:15px;border-radius:8px;border-left:3px solid var(--primary);"> <p style="color:var(--text-muted);font-size:0.85rem;">Indicações Totais</p> <p style="font-size:1.5rem;font-weight:700;color:var(--primary);" id="refTotalIndicacoes">0</p> </div> <div style="background:var(--bg-card);padding:15px;border-radius:8px;border-left:3px solid var(--success);"> <p style="color:var(--text-muted);font-size:0.85rem;">Aprovadas</p> <p style="font-size:1.5rem;font-weight:700;color:var(--success);" id="refAprovadas">0</p> </div> <div style="background:var(--bg-card);padding:15px;border-radius:8px;border-left:3px solid var(--accent);"> <p style="color:var(--text-muted);font-size:0.85rem;">Recompensas</p> <p style="font-size:1.5rem;font-weight:700;color:var(--accent);" id="refRecompensas">R$ 0,00</p> </div> </div> <h3 style="margin-top:20px;margin-bottom:10px;color:var(--text-primary);">Histórico</h3> <div id="refHistorico" style="max-height:300px;overflow-y:auto;"> <p style="color:var(--text-muted);text-align:center;padding:20px;">Nenhuma indicação realizada ainda.</p> </div> </div> </section> <!-- Doações -->
+<section class="conta-card conta-card-full">
+<h2><i class="fas fa-download"></i> Histórico de Downloads</h2>
+<div class="conta-card-body" id="listaDownloads">
+<p style="color:var(--text-secondary);">Nenhum download registrado.</p>
+</div>
+</section>
+</div>
+<div class="conta-actions">
+<button class="btn btn-outline" id="btnAlterarSenha"><i class="fas fa-key"></i> Alterar senha</button>
+<button class="btn btn-danger" id="btnSair"><i class="fas fa-sign-out-alt"></i> Sair</button>
+</div>
+</div>
+</main>
+<!-- Modal Editar Perfil -->
+<div class="modal-overlay" id="modalPerfil">
+<div class="modal-box">
+<button class="modal-close" id="modalPerfilFechar">&times;</button>
+<h3>Editar Perfil</h3>
+<div class="auth-error" id="perfilErro"></div>
+<div class="auth-group"><label>Nome</label><input type="text" id="editNome" /></div>
+<div class="auth-group"><label>Telefone</label><input type="tel" id="editTelefone" placeholder="(11) 99999-9999" /></div>
+<label class="auth-checkbox" style="margin-bottom:16px;">
+<input type="checkbox" id="editNewsletter" />
+<span>Receber novidades por e-mail</span>
+</label>
+<button class="auth-btn" id="btnSalvarPerfil">Salvar</button>
+</div>
+</div>
+<!-- Modal Alterar Senha -->
+<div class="modal-overlay" id="modalSenha">
+<div class="modal-box">
+<button class="modal-close" id="modalSenhaFechar">&times;</button>
+<h3>Alterar Senha</h3>
+<div class="auth-error" id="senhaErro"></div>
+<div class="auth-group"><label>Senha atual</label><input type="password" id="editSenhaAtual" /></div>
+<div class="auth-group"><label>Nova senha (mín. 6 caracteres)</label><input type="password" id="editNovaSenha" /></div>
+<div class="auth-group"><label>Confirmar nova senha</label><input type="password" id="editConfirmaSenha" /></div>
+<button class="auth-btn" id="btnSalvarSenha">Alterar senha</button>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/auth.js"></script>
+<script>     (function () {         var $ = function (id) { return document.getElementById(id); };          function toast(msg, tipo) {             var t = $('toast');             if (!t) return;             t.textContent = msg;             t.className = 'toast show toast-' + (tipo || 'info');             clearTimeout(t._timer);             t._timer = setTimeout(function () { t.classList.remove('show'); }, 4000);         }          function api(action, data, cb, method) {             var xhr = new XMLHttpRequest();             xhr.open(method || (data ? 'POST' : 'GET'), 'sistema/auth.php?action=' + action, true);             xhr.setRequestHeader('Content-Type', 'application/json');             xhr.onload = function () { try { cb(JSON.parse(xhr.responseText)); } catch (e) { cb({ success: false, error: 'Erro de conexão.' }); } };             xhr.onerror = function () { cb({ success: false, error: 'Erro de conexão.' }); };             xhr.send(data ? JSON.stringify(data) : null);         }          function carregarPerfil() {             var est = Auth.getEstado();             if (!est.logado) { window.location.href = 'login.html'; return; }              api('perfil', null, function (res) {                 if (!res.success) { window.location.href = 'login.html'; return; }                 var u = res.usuario;                  // Avatar                 var avatar = $('contaAvatar');                 avatar.textContent = u.nome ? u.nome.charAt(0).toUpperCase() : '?';                  $('contaNome').textContent = u.nome || 'Usuário';                 $('contaEmail').textContent = u.email;                  var nivelEl = $('contaNivel');                 nivelEl.textContent = u.nivel === 'membro' ? 'Membro' : 'Gratuito';                 nivelEl.className = 'conta-nivel conta-nivel-' + u.nivel;                  $('cNome').textContent = u.nome || '-';                 $('cEmail').textContent = u.email || '-';                 $('cTelefone').textContent = u.telefone || '-';                 $('cDataCadastro').textContent = u.data_cadastro ? u.data_cadastro.split(' ')[0].split('-').reverse().join('/') : '-';                 $('cUltimoLogin').textContent = u.ultimo_login ? u.ultimo_login.split(' ')[0].split('-').reverse().join('/') : '-';                 $('cTotalDoacoes').textContent = 'R$ ' + (u.total_doacoes || 0).toFixed(2).replace('.', ',');                  // Assinatura                 var assCard = $('cardAssinatura');                 if (u.assinatura) {                     assCard.innerHTML = '<div class="conta-status"><i class="fas fa-crown" style="color:var(--warning);font-size:2rem;"></i><p><strong>Plano ' + u.assinatura.tipo + '</strong></p><p style="color:var(--text-secondary);font-size:0.9rem;">' + (u.assinatura.data_expiracao ? 'Válido até ' + u.assinatura.data_expiracao.split(' ')[0].split('-').reverse().join('/') : '') + '</p></div>';                 }                  // Downloads                 var dlEl = $('listaDownloads');                 if (u.downloads && u.downloads.length > 0) {                     var html = '<table class="conta-table"><thead><tr><th>Programa</th><th>Data</th></tr></thead><tbody>';                     u.downloads.forEach(function (d) {                         html += '<tr><td>' + (d.programa || 'Desconhecido') + '</td><td>' + (d.data_download ? d.data_download.split(' ')[0].split('-').reverse().join('/') : '-') + '</td></tr>';                     });                     html += '</tbody></table>';                     dlEl.innerHTML = html;                 }             });         }          // -- Editar perfil ------------------------------------         $('btnEditarPerfil').addEventListener('click', function () {             $('editNome').value = $('cNome').textContent === '-' ? '' : $('cNome').textContent;             $('editTelefone').value = $('cTelefone').textContent === '-' ? '' : $('cTelefone').textContent;             $('editNewsletter').checked = true;             $('modalPerfil').classList.add('active');         });          $('modalPerfilFechar').addEventListener('click', function () { $('modalPerfil').classList.remove('active'); });         $('modalPerfil').addEventListener('click', function (e) { if (e.target === this) this.classList.remove('active'); });          $('btnSalvarPerfil').addEventListener('click', function () {             var nome = $('editNome').value.trim();             var tel = $('editTelefone').value.trim();             var news = $('editNewsletter').checked;             var errEl = $('perfilErro');             errEl.style.display = 'none';             if (!nome) { errEl.textContent = 'Informe seu nome.'; errEl.style.display = 'block'; return; }             api('atualizar_perfil', { nome: nome, telefone: tel, newsletter: news ? 1 : 0 }, function (res) {                 if (res.success) { toast('Perfil atualizado!', 'success'); $('modalPerfil').classList.remove('active'); carregarPerfil(); }                 else { errEl.textContent = res.error; errEl.style.display = 'block'; }             });         });          // -- Alterar senha ------------------------------------         $('btnAlterarSenha').addEventListener('click', function () {             $('editSenhaAtual').value = '';             $('editNovaSenha').value = '';             $('editConfirmaSenha').value = '';             $('senhaErro').style.display = 'none';             $('modalSenha').classList.add('active');         });          $('modalSenhaFechar').addEventListener('click', function () { $('modalSenha').classList.remove('active'); });         $('modalSenha').addEventListener('click', function (e) { if (e.target === this) this.classList.remove('active'); });          $('btnSalvarSenha').addEventListener('click', function () {             var atual = $('editSenhaAtual').value;             var nova = $('editNovaSenha').value;             var conf = $('editConfirmaSenha').value;             var errEl = $('senhaErro');             errEl.style.display = 'none';             if (!atual) { errEl.textContent = 'Informe sua senha atual.'; errEl.style.display = 'block'; return; }             if (nova.length < 6) { errEl.textContent = 'A nova senha deve ter no mínimo 6 caracteres.'; errEl.style.display = 'block'; return; }             if (nova !== conf) { errEl.textContent = 'As senhas não conferem.'; errEl.style.display = 'block'; return; }             api('alterar_senha', { senha_atual: atual, nova_senha: nova }, function (res) {                 if (res.success) { toast('Senha alterada!', 'success'); $('modalSenha').classList.remove('active'); }                 else { errEl.textContent = res.error; errEl.style.display = 'block'; }             });         });          // -- Sair ---------------------------------------------         $('btnSair').addEventListener('click', function () {             Auth.logout(function () { window.location.href = 'index.html'; });         });          // -- Menu ---------------------------------------------         $('menuToggle').addEventListener('click', function () { document.getElementById('navMenu').classList.toggle('active'); });         $('themeToggle').addEventListener('click', function () {             var html = document.documentElement;             var theme = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';             html.setAttribute('data-theme', theme);             localStorage.setItem('tecnoficina-theme', theme);         });          Auth.onReady(carregarPerfil);     })();     </script>
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html> 

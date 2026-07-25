@@ -1,0 +1,70 @@
+backend:
+  name: github
+  repo: edmarkes/TecnOficina
+  branch: main
+  auth_methods: [token]
+
+media_folder: assets
+public_folder: /assets
+
+collections:
+  - name: "programas"
+    label: "Programas"
+    label_singular: "Programa"
+    folder: "_data/programas"
+    create: true
+    format: "yml"
+    identifier_field: nome
+    summary: "{{nome}} — {{preco_exibe}}"
+    fields:
+      - {label: "ID", name: "id", widget: "string", required: true}
+      - {label: "Nome", name: "nome", widget: "string", required: true}
+      - {label: "Slug", name: "slug", widget: "string", required: true}
+      - {label: "Categoria", name: "categoria", widget: "select", options: ["destaque", "ferramenta", "servico"], required: true}
+      - {label: "Descrição Curta", name: "descricao_curta", widget: "text", required: true}
+      - {label: "Descrição Longa", name: "descricao_longa", widget: "text", required: false}
+      - {label: "Ícone", name: "icone", widget: "string", required: false}
+      - {label: "Cor do Ícone", name: "cor_icone", widget: "string", required: false}
+      - {label: "Features", name: "features", widget: "list", required: false}
+      - {label: "URL Download", name: "download_url", widget: "string", required: false}
+      - {label: "Versão", name: "versao", widget: "string", required: false}
+      - {label: "Trial", name: "trial", widget: "boolean", required: false, default: true}
+      - {label: "Tipo Preço", name: "tipo_preco", widget: "select", options: ["planos", "fixo", "gratuito"], required: true}
+      - {label: "Preço Exibe", name: "preco_exibe", widget: "string", required: false}
+      - {label: "Preço Label", name: "preco_label", widget: "string", required: false}
+      - {label: "WhatsApp Text", name: "whatsapp_text", widget: "string", required: false}
+      - {label: "Página", name: "pagina", widget: "string", required: false}
+      - label: "Planos"
+        name: "planos"
+        widget: "list"
+        required: false
+        fields:
+          - {label: "ID", name: "id", widget: "string"}
+          - {label: "Nome", name: "nome", widget: "string"}
+          - {label: "Preço", name: "preco", widget: "number", value_type: "int"}
+          - {label: "Período", name: "periodo", widget: "string"}
+          - {label: "Destaque", name: "destaque", widget: "boolean", default: false}
+          - {label: "WhatsApp Text", name: "whatsapp_text", widget: "string"}
+      - label: "Desconto por Volume"
+        name: "bulk_discount"
+        widget: "object"
+        required: false
+        fields:
+          - {label: "Ativado", name: "enabled", widget: "boolean", default: true}
+          - {label: "Desconto Inicial (%)", name: "starting_discount", widget: "number", value_type: "float"}
+          - {label: "Incremento (%)", name: "increment", widget: "number", value_type: "float"}
+          - {label: "Desconto Máximo (%)", name: "max_discount", widget: "number", value_type: "float"}
+  - name: "servicos"
+    label: "Serviços"
+    label_singular: "Serviço"
+    folder: "_data/servicos"
+    create: true
+    format: "yml"
+    identifier_field: nome
+    summary: "{{nome}} — {{preco}}"
+    fields:
+      - {label: "ID", name: "id", widget: "string", required: true}
+      - {label: "Nome", name: "nome", widget: "string", required: true}
+      - {label: "Ícone", name: "icone", widget: "string", required: false}
+      - {label: "Descrição", name: "descricao", widget: "text", required: true}
+      - {label: "Preço", name: "preco", widget: "string", required: false}

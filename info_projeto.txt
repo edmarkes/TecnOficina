@@ -1,0 +1,72 @@
+====================================================================
+  INFORMACOES DO PROJETO - TECNOFICINA
+  Mantenha este arquivo atualizado e seguro!
+====================================================================
+
+== GITHUB ==
+
+Usuario: edmarkes
+Repositorio: TecnOficina-Programas
+URL: https://github.com/edmarkes/TecnOficina-Programas
+Release tag: v1.0.0-beta
+API: https://api.github.com/repos/edmarkes/TecnOficina-Programas
+
+Token (escopo repo):
+[REMOVER DO GITHUB - usar token do ambiente]
+
+
+== FTP - HOSPEDAGEM DO SITE TECNOFICINA ==
+
+Host: 46.202.145.152
+Usuario: u545969621
+Senha: TecnOficina123#
+Diretorio remoto: /domains/tecnoficina.com.br/public_html
+Site: https://tecnoficina.com.br
+
+
+== PROJETOS NO GITHUB RELEASE (assets da v1.0.0-beta) ==
+
+- GestorTecnOficina.exe  (Gestor TecnOficina)
+- GestorSites.zip        (Gestor de Sites)
+- Hermes.zip             (Hermes Messenger)
+- Arbor.zip              (Navigatio Arbor)
+- BakProgs.exe           (BakProgs)
+- Internetador.exe       (Internetador)
+- KillZap.zip            (KillZap)
+- NavigatoresSalvatoris.exe  (Navigatores Salvatoris)
+- NetworkSalvatoris.exe  (Network Salvatoris)
+- StockerMail.exe        (StockerMail)
+- Aleator.zip            (Aleator)
+
+
+== COMO ATUALIZAR UM PROJETO ==
+
+1. Compilar o projeto com PyInstaller (.spec)
+2. Executar GestorTecnOficina > aba Programas > Upload para GitHub
+   - Ou usar a API diretamente:
+     DELETE /repos/edmarkes/TecnOficina-Programas/releases/assets/{id}
+     POST  /repos/edmarkes/TecnOficina-Programas/releases/{release_id}/assets?name={arquivo}
+
+
+== SITES RELACIONADOS ==
+
+- Site institucional: https://tecnoficina.com.br
+- Repositorio GitHub: https://github.com/edmarkes/TecnOficina-Programas
+- Gestor TecnOficina: D:\Labs\Projetos\Sites\GestorTecnOficina
+- Gestor Sites:       D:\Labs\Projetos\GestorSites
+- Hermes:             D:\Labs\Projetos\Hermes
+- Navigatio Arbor:    D:\Labs\Projetos\Navigatio Arbor
+
+
+== LICENCAS ==
+
+Os modulos de licenca (licenca_gestorsites.py, licenca_hermes.py) foram
+gerados pelo Licenciador em D:\Labs\Projetos\Licenciador.
+Para gerar novas chaves, usar o Licenciador com a chave privada.
+
+
+== CONTATO ==
+
+Desenvolvedor: Eduardo Marques
+Email: edmarkes@gmail.com
+====================================================================

@@ -1,0 +1,81 @@
+/* Badges - TecnOficina Controls */
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+/* Tamanhos */
+.badge-sm { padding: 2px 8px; font-size: 0.65rem; }
+.badge-lg { padding: 6px 14px; font-size: 0.85rem; }
+
+/* Status */
+.badge-free {
+  background: #e0e0e0;
+  color: #000;
+}
+
+.badge-member {
+  background: #2196F3;
+  color: #fff;
+}
+
+.badge-beta {
+  background: #FF5722;
+  color: #fff;
+}
+
+.badge-premium {
+  background: #FFD700;
+  color: #000;
+}
+
+.badge-pendente {
+  background: #FFC107;
+  color: #000;
+}
+
+/* Hierarquia */
+.badge-contribuidor {
+  background: #FF9800;
+  color: #fff;
+}
+
+.badge-moderador {
+  background: #9C27B0;
+  color: #fff;
+}
+
+.badge-admin {
+  background: #F44336;
+  color: #fff;
+}
+
+.badge-verificado {
+  background: #4CAF50;
+  color: #fff;
+}
+
+/* Icon spacing */
+.badge i {
+  margin-right: 4px;
+}
+
+/* Badge em contexto de usuário */
+.user-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}

@@ -1,0 +1,81 @@
+/* Formulários - TecnOficina Controls */
+
+.form { display: flex; flex-direction: column; gap: 20px; }
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="password"],
+.form-group textarea,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #12121f;
+  color: #e0e0e0;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #00E5FF;
+  background: #1a1a2e;
+  box-shadow: 0 0 8px rgba(0, 229, 255, 0.2);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-text {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.form-error {
+  color: #F44336;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.form-success {
+  color: #4CAF50;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.checkbox span {
+  font-size: 0.95rem;
+  color: #e0e0e0;
+}

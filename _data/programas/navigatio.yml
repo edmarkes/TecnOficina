@@ -1,0 +1,56 @@
+id: navigatio
+nome: Navigatio Arbor
+slug: navigatio
+categoria: destaque
+descricao_curta: Navegador de pastas profissional com pré-visualização inteligente. Explore, organize e gerencie seus arquivos como nunca antes.
+descricao_longa: O Navigatio Arbor é um navegador de pastas completo com recursos profissionais de pré-visualização. Diferente do Windows Explorer tradicional, ele permite visualizar o conteúdo de diversos tipos de arquivos diretamente na interface — sem precisar abrir programas externos.
+icone: fas fa-folder-tree
+cor_icone: '#00E676'
+features:
+  - Navegação visual por diretórios
+  - Pré-visualização de TXT, JSON, SQLite, ZIP
+  - Visualizador de imagens integrado
+  - Exportação de árvore de diretórios
+  - Copiar, colar, renomear, excluir
+download_url: https://github.com/edmarkes/TecnOficina-Programas/releases/download/v1.0.0-beta/Arbor.zip
+versao: v1.0.0-beta
+trial: true
+tipo_preco: planos
+preco_exibe: A partir de R$ 20
+preco_label: / licença por período
+preco_valor: 20
+whatsapp_text: Olá! Gostaria de saber mais sobre os planos do Navigatio Arbor
+pagina: pages/navigatio-arbor.html
+planos:
+  - id: 30d
+    nome: 30 Dias
+    preco: 20
+    periodo: experimente por 1 mês
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o Navigatio Arbor - Plano de 30 dias (R$20)
+  - id: 90d
+    nome: 90 Dias
+    preco: 54
+    periodo: economize R$ 6
+    economia: 6
+    destaque: true
+    whatsapp_text: Olá! Gostaria de adquirir o Navigatio Arbor - Plano de 90 dias (R$54)
+  - id: 180d
+    nome: 180 Dias
+    preco: 102
+    periodo: 6 meses - economize R$ 18
+    economia: 18
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o Navigatio Arbor - Plano de 180 dias (R$102)
+  - id: 360d
+    nome: 360 Dias
+    preco: 180
+    periodo: 1 ano - economize R$ 60
+    economia: 60
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o Navigatio Arbor - Plano de 360 dias (R$180)
+bulk_discount:
+  enabled: true
+  starting_discount: 0.10
+  increment: 0.02
+  max_discount: 0.20

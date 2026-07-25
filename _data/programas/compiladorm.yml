@@ -1,0 +1,56 @@
+id: compiladorm
+nome: CompiladorM
+slug: compiladorm
+categoria: destaque
+descricao_curta: Arsenal TecnOficina — Compile scripts Python em executáveis Windows (.exe) com facilidade e rapidez.
+descricao_longa: CompiladorM é uma ferramenta profissional para compilar scripts Python em executáveis Windows (.exe). Desenvolvido pela TecnOficina, permite compilar projetos modulares com estrutura de pastas, suporte a múltiplas versões do Python e interface intuitiva.
+icone: fas fa-code
+cor_icone: '#00E5FF'
+features:
+  - Compilação de scripts Python para .exe
+  - Suporte a projetos modulares
+  - Múltiplas versões do Python
+  - Interface intuitiva
+  - Editor integrado
+download_url: https://github.com/edmarkes/TecnOficina-Programas/releases/download/v1.0.0-beta/CompiladorM.zip
+versao: v2.0
+trial: true
+tipo_preco: planos
+preco_exibe: A partir de R$ 25
+preco_label: / licença por período
+preco_valor: 25
+whatsapp_text: Olá! Gostaria de saber mais sobre os planos do CompiladorM
+pagina: programas/compiladorm.html
+planos:
+  - id: 30d
+    nome: 30 Dias
+    preco: 25
+    periodo: experimente por 1 mês
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o CompiladorM - Plano de 30 dias (R$25)
+  - id: 90d
+    nome: 90 Dias
+    preco: 68
+    periodo: economize R$ 7
+    economia: 7
+    destaque: true
+    whatsapp_text: Olá! Gostaria de adquirir o CompiladorM - Plano de 90 dias (R$68)
+  - id: 180d
+    nome: 180 Dias
+    preco: 128
+    periodo: 6 meses - economize R$ 22
+    economia: 22
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o CompiladorM - Plano de 180 dias (R$128)
+  - id: 360d
+    nome: 360 Dias
+    preco: 225
+    periodo: 1 ano - economize R$ 75
+    economia: 75
+    destaque: false
+    whatsapp_text: Olá! Gostaria de adquirir o CompiladorM - Plano de 360 dias (R$225)
+bulk_discount:
+  enabled: true
+  starting_discount: 0.10
+  increment: 0.02
+  max_discount: 0.20

@@ -1,0 +1,74 @@
+/* Botões - TecnOficina Controls */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Tamanhos */
+.btn-sm { padding: 6px 12px; font-size: 0.85rem; }
+.btn-lg { padding: 14px 20px; font-size: 1.05rem; }
+
+/* Cores */
+.btn-primary {
+  background: #00E5FF;
+  color: #000;
+}
+.btn-primary:hover:not(:disabled) { background: #00d4ff; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 229, 255, 0.3); }
+.btn-primary:active:not(:disabled) { transform: translateY(0); }
+
+.btn-success {
+  background: #4CAF50;
+  color: #fff;
+}
+.btn-success:hover:not(:disabled) { background: #45a049; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3); }
+
+.btn-warning {
+  background: #FF9800;
+  color: #fff;
+}
+.btn-warning:hover:not(:disabled) { background: #f08700; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3); }
+
+.btn-danger {
+  background: #F44336;
+  color: #fff;
+}
+.btn-danger:hover:not(:disabled) { background: #da190b; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3); }
+
+.btn-outline {
+  background: transparent;
+  color: #e0e0e0;
+  border: 1px solid #444;
+}
+.btn-outline:hover:not(:disabled) {
+  background: #1a1a2e;
+  border-color: #00E5FF;
+  color: #00E5FF;
+}
+
+/* Estados */
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn i {
+  font-size: 1em;
+}
+
+/* Grupo de botões */
+.btn-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

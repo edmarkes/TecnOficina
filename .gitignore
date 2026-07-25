@@ -1,0 +1,6 @@
+info_projeto.txt
+*.db
+*.sqlite
+sistema/db/
+Exe/
+backend/

@@ -1,0 +1,149 @@
+# TecnOficina - Apache Configuration
+# Performance, Security & Rewrite Rules
+
+# ============================================================
+# CHARSET
+# ============================================================
+AddDefaultCharset UTF-8
+
+# ============================================================
+# COMPRESSION
+# ============================================================
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/xml
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE font/truetype
+  AddOutputFilterByType DEFLATE font/opentype
+  
+  BrowserMatch ^Mozilla/4 gzip-only-text/html
+  BrowserMatch ^Mozilla/4\.0[678] no-gzip
+  BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+  Header append Vary Accept-Encoding
+</IfModule>
+
+# ============================================================
+# CACHING
+# ============================================================
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 week"
+  
+  # HTML
+  ExpiresByType text/html "access plus 1 hour"
+  
+  # CSS & JavaScript
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/javascript "access plus 1 week"
+  
+  # Images
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/gif "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 month"
+  
+  # Fonts
+  ExpiresByType font/truetype "access plus 1 month"
+  ExpiresByType font/opentype "access plus 1 month"
+  ExpiresByType application/x-font-woff "access plus 1 month"
+  
+  # Media
+  ExpiresByType audio/mpeg "access plus 1 month"
+  ExpiresByType video/mp4 "access plus 1 month"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=3600"
+
+  Header unset ETag
+  FileETag None
+</IfModule>
+
+# ============================================================
+# SECURITY
+# ============================================================
+
+# Disable directory indexing
+Options -Indexes
+
+# Remove server info
+<IfModule mod_headers.c>
+  Header always unset X-Powered-By
+  Header always unset Server
+</IfModule>
+
+# Prevent access to sensitive files
+<FilesMatch "(^#.*#|\.(conf|ini|log|sh|sql|swp|swo|swn|bak|pem|key)$|^\.)">
+  Order allow,deny
+  Deny from all
+  Satisfy All
+</FilesMatch>
+
+# Prevent direct access to PHP in uploads
+<Directory "*/uploads">
+  php_flag engine off
+  <FilesMatch "\.php$">
+    Deny from all
+  </FilesMatch>
+</Directory>
+
+# ============================================================
+# MIME TYPES
+# ============================================================
+
+<IfModule mod_mime.c>
+  AddType application/javascript js
+  AddType application/json json
+  AddType text/css css
+  AddType image/svg+xml svg svgz
+  AddEncoding gzip svgz
+  AddType application/font-woff woff
+  AddType application/font-woff2 woff2
+  AddType application/vnd.ms-fontobject eot
+  AddType application/x-font-ttf ttf
+  AddType application/x-font-opentype otf
+</IfModule>
+
+# ============================================================
+# REWRITE RULES (Optional)
+# ============================================================
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  # Force HTTPS (uncomment when ready)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  
+  # Remove trailing slash
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [L,R=301]
+  
+  # Add trailing slash to directories
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.+[^/])$ /$1/ [L,R=301]
+</IfModule>
+
+# ============================================================
+# PHP Configuration
+# ============================================================
+
+<IfModule mod_php.c>
+  php_value upload_max_filesize 50M
+  php_value post_max_size 50M
+  php_value max_execution_time 300
+  php_flag display_errors Off
+  php_flag log_errors On
+  php_value error_log /var/log/php_error.log
+</IfModule>

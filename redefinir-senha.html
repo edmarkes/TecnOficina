@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<title>Redefinir Senha — TecnOficina</title>
+<meta property="og:title" content="Redefinir Senha — TecnOficina">
+<meta property="og:description" content="TecnOficina - Soluções inteligentes em tecnologia.">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta property="og:url" content="https://tecnoficina.com.br/redefinir-senha.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Redefinir Senha — TecnOficina">
+<meta name="twitter:description" content="TecnOficina - Soluções inteligentes em tecnologia.">
+<meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
+
+<script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="css/style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T36XSRLDF6');
+</script>
+</head>
+<body>
+<main class="auth-page">
+<div class="auth-container" style="max-width:400px;">
+<div style="text-align:left;margin-bottom:4px;"><a href="javascript:history.back()" class="back-link"><i class="fas fa-arrow-left"></i> Voltar</a></div>
+<div class="auth-forms">
+<div class="auth-form active">
+<div class="auth-header">
+<div class="auth-icon"><i class="fas fa-key"></i></div>
+<h2>Redefinir senha</h2>
+<p>Digite sua nova senha.</p>
+</div>
+<div class="auth-error" id="redefinirErro"></div>
+<div class="auth-success" id="redefinirSucesso"></div>
+<div class="auth-group">
+<label for="redefinirSenha">Nova senha (mín. 6 caracteres)</label>
+<input type="password" id="redefinirSenha" placeholder="Nova senha" autocomplete="new-password" required />
+</div>
+<div class="auth-group">
+<label for="redefinirConfirma">Confirmar nova senha</label>
+<input type="password" id="redefinirConfirma" placeholder="Confirme a senha" autocomplete="new-password" required />
+</div>
+<button class="auth-btn" id="btnRedefinir"><i class="fas fa-check"></i> Redefinir senha</button>
+</div>
+</div>
+</div>
+</main>
+<script>     (function () {         var $ = function (id) { return document.getElementById(id); };         var params = new URLSearchParams(window.location.search);         var token = params.get('token') || '';         var email = params.get('email') || '';          $('btnRedefinir').addEventListener('click', function () {             var senha = $('redefinirSenha').value;             var conf = $('redefinirConfirma').value;             var errEl = $('redefinirErro');             var succEl = $('redefinirSucesso');             errEl.style.display = 'none';             succEl.style.display = 'none';              if (senha.length < 6) { errEl.textContent = 'A senha deve ter no mínimo 6 caracteres.'; errEl.style.display = 'block'; return; }             if (senha !== conf) { errEl.textContent = 'As senhas não conferem.'; errEl.style.display = 'block'; return; }              var btn = $('btnRedefinir');             btn.disabled = true;             btn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Redefinindo...';              var xhr = new XMLHttpRequest();             xhr.open('POST', 'sistema/auth.php?action=redefinir', true);             xhr.setRequestHeader('Content-Type', 'application/json');             xhr.onload = function () {                 btn.disabled = false;                 btn.innerHTML = '<i class="fas fa-check"></i> Redefinir senha';                 try {                     var res = JSON.parse(xhr.responseText);                     if (res.success) {                         succEl.textContent = 'Senha redefinida! Redirecionando para o login...';                         succEl.style.display = 'block';                         setTimeout(function () { window.location.href = 'login.html'; }, 2000);                     } else {                         errEl.textContent = res.error;                         errEl.style.display = 'block';                     }                 } catch (e) { errEl.textContent = 'Erro de conexão.'; errEl.style.display = 'block'; }             };             xhr.onerror = function () { btn.disabled = false; btn.innerHTML = '<i class="fas fa-check"></i> Redefinir senha'; errEl.textContent = 'Erro de conexão.'; errEl.style.display = 'block'; };             xhr.send(JSON.stringify({ token: token, email: email, senha: senha }));         });     })();     </script>
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html> 
