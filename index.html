@@ -363,7 +363,7 @@ fetch('dados.json?_='+Date.now())
         '<p class="program-desc">' + p.descricao_curta + '</p>' +
         '<ul class="program-features">' + featuresHtml + '</ul>' +
         '<div class="program-footer">' + priceHtml +
-        '<a href="' + (p.pagina || '#') + '" class="btn-details"><i class="fas fa-info-circle"></i> Saiba mais</a>' +
+        '<a href="programa.html?id=' + p.id + '" class="btn-details"><i class="fas fa-info-circle"></i> Saiba mais</a>' +
         (p.download_url ? '<button class="btn btn-success" onclick="window.open(\'' + p.download_url + '\',\'_blank\')"><i class="fas fa-download"></i> ' + downloadText + '</button>' : '') +
         '</div></div>';
     });

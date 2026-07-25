@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.png">
+<title>TecnOficina</title>
+<meta property="og:title" content="TecnOficina">
+<meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="css/style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T36XSRLDF6');</script>
+<style>
+.plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+.plan-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 24px; text-align: center; transition: all .2s; }
+.plan-card.destaque { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+.plan-card h4 { font-size: 1.1rem; margin-bottom: 4px; }
+.plan-card .plan-price { font-size: 1.8rem; font-weight: 700; color: var(--primary); margin: 8px 0; }
+.plan-card .plan-period { color: var(--text-secondary); font-size: .85rem; margin-bottom: 12px; }
+.plan-card .plan-btn { display: inline-block; padding: 8px 20px; background: var(--primary); color: #000; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: .9rem; }
+.plan-card.destaque .plan-btn { background: #111; color: var(--primary); }
+.screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 24px 0; }
+.screenshots img { width: 100%; border-radius: 8px; border: 1px solid var(--border-color); }
+.bulk-section { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 24px; margin: 24px 0; }
+.qty-selector { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.qty-btn { padding: 8px 16px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); border-radius: 8px; cursor: pointer; font-size: .9rem; }
+.qty-btn.active { background: var(--primary); color: #000; border-color: var(--primary); }
+#loading { text-align: center; padding: 80px 20px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<header class="navbar"><div class="container">
+<a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li><li><a href="loja.html">Loja</a></li><li><a href="index.html#contato">Contato</a></li><li><a href="login.html">Entrar</a></li>
+<li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
+</ul>
+<div class="nav-right"><button class="theme-toggle" id="themeToggle"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
+<div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div></div>
+</div></header>
+
+<div id="loading"><i class="fas fa-spinner fa-spin" style="font-size:2rem;"></i><p style="margin-top:16px;">Carregando...</p></div>
+
+<main id="mainContent" style="display:none;"></main>
+
+<footer><div class="container"><div class="footer-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;padding:48px 0;">
+<div><h4>TecnOficina</h4><p style="color:var(--text-secondary);font-size:.9rem;">Soluções inteligentes em tecnologia desde 1985.</p></div>
+<div><h4>Links</h4><a href="index.html#programas" class="fn-item">Programas</a><a href="ferramentas/index.html" class="fn-item">Ferramentas</a><a href="index.html#servicos" class="fn-item">Serviços</a></div>
+<div><h4>Contato</h4><p style="font-size:.85rem;color:var(--text-secondary);"><i class="fab fa-whatsapp"></i> (21) 98975-5488<br><i class="fas fa-envelope"></i> contato@tecnoficina.com.br</p></div>
+</div>
+<div class="footer-bottom" style="border-top:1px solid var(--border-color);padding:16px 0;text-align:center;font-size:.8rem;color:var(--text-muted);">
+<p>&copy; 2026 TecnOficina | <span id="visitCount">...</span></p></div></div></footer>
+
+<a href="https://wa.me/5521989755488" target="_blank" class="whatsapp-float" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><p id="toastMessage"></p></div>
+
+<script>
+var params = new URLSearchParams(window.location.search);
+var progId = params.get('id') || 'hermes';
+
+fetch('dados.json?_='+Date.now())
+.then(function(r){return r.json();})
+.then(function(dados){
+  var p = null;
+  if (dados.programas) { dados.programas.forEach(function(x){ if (x.id === progId || x.slug === progId) p = x; }); }
+  if (!p) { document.getElementById('loading').innerHTML = '<p style="color:var(--text-secondary);">Programa nao encontrado.</p>'; return; }
+
+  document.title = p.nome + ' - TecnOficina';
+  document.getElementById('loading').style.display = 'none';
+  var main = document.getElementById('mainContent');
+  main.style.display = 'block';
+
+  var bg = (p.cor_icone || '#00E5FF') + '1a';
+  var color = p.cor_icone || '#00E5FF';
+  var feats = ''; if (p.features) p.features.forEach(function(f){ feats += '<li><i class=\"fas fa-check\"></i> '+f+'</li>'; });
+  var plansHtml = '';
+  if (p.planos && p.planos.length > 0) {
+    plansHtml = '<h2 style=\"margin-top:32px;\">Planos e Precos</h2><div class=\"plan-grid\">';
+    p.planos.forEach(function(pl){
+      plansHtml += '<div class=\"plan-card'+(pl.destaque?' destaque':'')+'\">'+
+        '<h4>'+pl.nome+'</h4>'+
+        '<div class=\"plan-price\">R$ '+pl.preco.toFixed(0)+'</div>'+
+        '<div class=\"plan-period\">'+pl.periodo+'</div>'+
+        '<a href=\"https://wa.me/5521989755488?text='+encodeURIComponent(pl.whatsapp_text||'')+'\" target=\"_blank\" class=\"plan-btn\"><i class=\"fab fa-whatsapp\"></i> Comprar</a>'+
+        '</div>';
+    });
+    plansHtml += '</div>';
+  }
+
+  var bd = p.bulk_discount || {};
+  var bulkHtml = '';
+  if (bd.enabled) {
+    bulkHtml = '<div class=\"bulk-section\"><h3><i class=\"fas fa-layer-group\"></i> Desconto por Volume</h3>'+
+      '<p style=\"color:var(--text-secondary);margin:8px 0;\">Quanto mais licencas, maior o desconto:</p>'+
+      '<div class=\"qty-selector\" id=\"qtySel\">';
+    for (var q = 1; q <= 10; q++) {
+      var dsc = Math.min(((bd.starting_discount||0.10) + (q-2)*(bd.increment||0.02)), (bd.max_discount||0.20));
+      if (q===1) dsc = 0;
+      var total = (p.preco_valor||p.planos[0].preco) * q * (1-dsc);
+      bulkHtml += '<div class=\"qty-btn\" data-q=\"'+q+'\">'+q+'x<div style=\"font-size:.7rem;color:var(--text-muted);\">R$ '+total.toFixed(0)+'</div></div>';
+    }
+    bulkHtml += '</div></div>';
+  }
+
+  var html = '<section class=\"page-header has-wallpaper\"><div class=\"container\">'+
+    '<a href=\"index.html#programas\" class=\"btn-back\"><i class=\"fas fa-arrow-left\"></i> Voltar</a>'+
+    '<div class=\"breadcrumb\"><a href=\"index.html\">Inicio</a><i class=\"fas fa-chevron-right\"></i><span>'+p.nome+'</span></div>'+
+    '<div class=\"page-icon\" style=\"background:'+bg+';color:'+color+';\"><i class=\"'+(p.icone||'fas fa-code')+'\"></i></div>'+
+    '<h1>'+p.nome+'</h1><p>'+p.descricao_curta+'</p></div></section>'+
+
+    '<section class=\"detail-section\"><div class=\"container\"><div class=\"detail-grid reveal\">'+
+    '<div class=\"detail-text\"><h2>Sobre o '+p.nome+'</h2><p>'+(p.descricao_longa||p.descricao_curta)+'</p>'+
+    (p.versao?'<p style=\"margin-top:8px;color:var(--text-muted);\"><strong>Versao:</strong> '+p.versao+'</p>':'')+
+    '<ul class=\"program-features\" style=\"margin-top:16px;\">'+feats+'</ul>'+
+    (p.download_url?'<div style=\"margin-top:20px;\"><a href=\"'+p.download_url+'\" target=\"_blank\" class=\"btn btn-success\"><i class=\"fas fa-download\"></i> Download '+(p.trial?'Trial':'')+'</a></div>':'')+
+    '</div><div class=\"detail-visual\"></div></div>'+
+    plansHtml + bulkHtml +
+    '</div></section>';
+
+  main.innerHTML = html;
+})
+.catch(function(){
+  document.getElementById('loading').innerHTML = '<p style=\"color:var(--text-secondary);\">Erro ao carregar. Tente novamente.</p>';
+});
+</script>
+<script>fetch('contador.php').then(r=>r.json()).then(d=>{document.getElementById('visitCount').textContent=d.total.toLocaleString('pt-BR')+' visitas';}).catch(function(){});</script>
+<script src="js/main.js?v=4"></script>
+</body>
+</html>
