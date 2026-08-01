@@ -1,5 +1,5 @@
 ﻿/* ============================================================
-   auth.js â€” AutenticaÃ§Ã£o de usuÃ¡rios (frontend)
+   auth.js — Autenticação de usuários (frontend)
    ============================================================ */
 (function () {
     'use strict';
@@ -14,9 +14,9 @@
         xhr.setRequestHeader('Content-Type', 'application/json');
         xhr.onload = function () {
             try { cb(JSON.parse(xhr.responseText)); }
-            catch (e) { cb({ success: false, error: 'Erro de conexÃ£o.' }); }
+            catch (e) { cb({ success: false, error: 'Erro de conexão.' }); }
         };
-        xhr.onerror = function () { cb({ success: false, error: 'Erro de conexÃ£o.' }); };
+        xhr.onerror = function () { cb({ success: false, error: 'Erro de conexão.' }); };
         xhr.send(data ? JSON.stringify(data) : null);
     }
 

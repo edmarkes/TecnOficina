@@ -70,6 +70,15 @@ AddDefaultCharset UTF-8
   FileETag None
 </IfModule>
 
+# PHP nao deve ser cacheado (paginas variam por sessao/cookie)
+<IfModule mod_headers.c>
+  <FilesMatch "\.(php|cgi)$">
+    Header set Cache-Control "no-store, private, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "Thu, 19 Nov 1981 08:52:00 GMT"
+  </FilesMatch>
+</IfModule>
+
 # ============================================================
 # SECURITY
 # ============================================================
@@ -122,9 +131,9 @@ Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteEngine On
   
-  # Force HTTPS (uncomment when ready)
-  # RewriteCond %{HTTPS} off
-  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # Force HTTPS
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   
   # Remove trailing slash
   RewriteCond %{REQUEST_FILENAME} !-d

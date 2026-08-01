@@ -1,5 +1,5 @@
 ﻿/* ============================================================
-   download-auth.js v3 â€” Cadastro obrigatorio para downloads
+   download-auth.js v3 — Cadastro obrigatorio para downloads
    ============================================================ */
 (function() {
     'use strict';
@@ -135,7 +135,7 @@
                 var sessao = JSON.parse(xhrLogado.responseText);
                 if (sessao.success && sessao.logado) {
                     if (!sessao.usuario.verificado) {
-                        // Logado mas nao verificado â€” mostrar alerta e gate
+                        // Logado mas nao verificado — mostrar alerta e gate
                         var overlay = document.querySelector('.dg-overlay');
                         if (!overlay) overlay = criarModal();
                         overlay.classList.add('active');
@@ -222,7 +222,7 @@
                 return;
             }
             if (!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
-                mostrarErro('Informe um e-mail vÃ¡lido.');
+                mostrarErro('Informe um e-mail válido.');
                 return;
             }
             limparErro();

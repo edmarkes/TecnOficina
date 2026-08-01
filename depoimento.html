@@ -8,6 +8,7 @@
     <meta name="description" content="Compartilhe seu depoimento sobre os serviços de TI e programação da TecnOficina.">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.png">
     <title>Deixe um Depoimento — TecnOficina</title>
+<link rel="canonical" href="https://tecnoficina.com.br/depoimento.html">
 <meta property="og:title" content="Deixe um Depoimento — TecnOficina">
 <meta property="og:description" content="Compartilhe seu depoimento sobre os serviços de TI e programação da TecnOficina.">
 <meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
@@ -21,7 +22,7 @@
 
     <script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
     <link rel="stylesheet" href="css/style.css?v=12">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
         .depoimento-form {
@@ -221,11 +222,11 @@
                 <div class="form-group">
                     <label><i class="fas fa-star"></i> Avaliação *</label>
                     <div class="rating-group" id="ratingGroup">
-                        <button type="button" class="rating-btn" data-rating="1" title="Insatisfeito">⭐</button>
-                        <button type="button" class="rating-btn" data-rating="2" title="Ruim">⭐⭐</button>
-                        <button type="button" class="rating-btn" data-rating="3" title="Bom">⭐⭐⭐</button>
-                        <button type="button" class="rating-btn" data-rating="4" title="Muito Bom">⭐⭐⭐⭐</button>
-                        <button type="button" class="rating-btn" data-rating="5" title="Excelente">⭐⭐⭐⭐⭐</button>
+                        <button type="button" class="rating-btn" data-rating="1" title="Insatisfeito">?</button>
+                        <button type="button" class="rating-btn" data-rating="2" title="Ruim">??</button>
+                        <button type="button" class="rating-btn" data-rating="3" title="Bom">???</button>
+                        <button type="button" class="rating-btn" data-rating="4" title="Muito Bom">????</button>
+                        <button type="button" class="rating-btn" data-rating="5" title="Excelente">?????</button>
                     </div>
                     <input type="hidden" id="rating" name="rating" value="5">
                 </div>
@@ -281,10 +282,11 @@
                     <p>Soluções inteligentes em tecnologia desde 2024.</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Programas</h4>
-                    <a href="/programas/collectio.html">Collectio</a>
-                    <a href="/programas/instalatudo.html">InstalaTudo</a>
-                    <a href="/programas/dbfviewer.html">DBF Viewer</a>
+<h4>Programas</h4>
+<a href="/pages/hermes.html">Hermes Messenger</a>
+<a href="/pages/killzap.html">KillZap</a>
+<a href="/pages/navigatio-arbor.html">Navigatio Arbor</a>
+<a href="/pages/aleator.html">Aleator</a>
                 </div>
                 <div class="footer-links">
                     <h4>Links</h4>
@@ -330,15 +332,15 @@
             },
             suporte: {
                 titulo: "Suporte Técnico",
-                texto: "Quando tenho problemas com meu computador, sempre recorro à TecnOficina. O atendimento é rápido, eficiente e os técnicos sempre resolvem meu problema na primeira visita. Não tenho do que reclamar. Profissionais de verdade!"
+                texto: "Quando tenho problemas com meu computador, sempre recorro — TecnOficina. O atendimento — rápido, eficiente e os técnicos sempre resolvem meu problema na primeira visita. Não tenho do que reclamar. Profissionais de verdade!"
             },
             desenvolvimento: {
                 titulo: "Desenvolvimento Web",
-                texto: "Contratei a TecnOficina para desenvolver o site da minha empresa e ficou excepcional! O resultado superou minhas expectativas. O site é rápido, responsivo e fácil de usar. A comunicação com o desenvolvedor foi clara do início ao fim. Muito recomendado!"
+                texto: "Contratei a TecnOficina para desenvolver o site da minha empresa e ficou excepcional! O resultado superou minhas expectativas. O site — rápido, responsivo e fácil de usar. A comunicação com o desenvolvedor foi clara do início ao fim. Muito recomendado!"
             },
             consultoria: {
                 titulo: "Consultoria de TI",
-                texto: "A consultoria da TecnOficina foi fundamental para modernizar a infraestrutura de TI da minha empresa. Os consultores fizeram um diagnóstico completo, apresentaram soluções viáveis e ajudaram na implementação. Resultado: mais segurança, produtividade e economia. Ótimo investimento!"
+                texto: "A consultoria da TecnOficina foi fundamental para modernizar a infraestrutura de TI da minha empresa. Os consultores fizeram um diagnóstico completo, apresentaram soluções viáveis e ajudaram na implementação. Resultado: mais segurança, produtividade e economia. ótimo investimento!"
             }
         };
 
@@ -371,7 +373,7 @@
         function copiarExemplo() {
             navigator.clipboard.writeText(exemploAtual).then(() => {
                 const msg = document.getElementById('toast');
-                msg.textContent = '✓ Texto copiado!';
+                msg.textContent = '? Texto copiado!';
                 msg.classList.add('show');
                 setTimeout(() => msg.classList.remove('show'), 2000);
                 fecharExemplo();
@@ -415,3 +417,4 @@
 </a>
 </body>
 </html>
+

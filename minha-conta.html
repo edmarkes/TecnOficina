@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
@@ -9,6 +9,7 @@
 <meta name="description" content="Sua conta na TecnOficina — gerencie seus dados, downloads e assinatura.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.png">
 <title>Minha Conta — TecnOficina</title>
+<link rel="canonical" href="https://tecnoficina.com.br/minha-conta.html">
 <meta property="og:title" content="Minha Conta — TecnOficina">
 <meta property="og:description" content="Sua conta na TecnOficina — gerencie seus dados, downloads e assinatura.">
 <meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
@@ -22,7 +23,7 @@
 
 <script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <link rel="stylesheet" href="css/style.css?v=12">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
@@ -77,7 +78,7 @@
 <div class="conta-field"><label>E-mail</label><span id="cEmail">-</span></div>
 <div class="conta-field"><label>Telefone</label><span id="cTelefone">-</span></div>
 <div class="conta-field"><label>Membro desde</label><span id="cDataCadastro">-</span></div>
-<div class="conta-field"><label>Último login</label><span id="cUltimoLogin">-</span></div>
+<div class="conta-field"><label>último login</label><span id="cUltimoLogin">-</span></div>
 </div>
 <button class="btn btn-outline" id="btnEditarPerfil" style="margin-top:16px;width:100%;">
 <i class="fas fa-edit"></i> Editar dados                     </button>
@@ -89,7 +90,7 @@
 <div class="conta-status" id="contaStatusAssinatura">
 <i class="fas fa-star" style="color:var(--text-muted);font-size:2rem;"></i>
 <p><strong>Plano gratuito</strong></p>
-<p style="color:var(--text-secondary);font-size:0.9rem;">Você ainda não é membro.</p>
+<p style="color:var(--text-secondary);font-size:0.9rem;">Você ainda não — membro.</p>
 </div>
 <a href="clube-membros.html" class="btn btn-primary" style="margin-top:16px;width:100%;">
 <i class="fas fa-crown"></i> Ver planos de assinatura                         </a>

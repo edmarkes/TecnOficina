@@ -312,6 +312,7 @@ $sem_senha = $total_usuarios - $com_senha;
 <a href="?tab=indicações" class="tab <?= $tab === 'indicações' ? 'active' : '' ?>"><i class="fas fa-share-nodes"></i> Indicações</a>
 <a href="?tab=contatos" class="tab <?= $tab === 'contatos' ? 'active' : '' ?>"><i class="fas fa-envelope"></i> Contatos</a>
 <a href="?tab=logs" class="tab <?= $tab === 'logs' ? 'active' : '' ?>"><i class="fas fa-history"></i> Logs</a>
+        <a href="?tab=notificacoes" class="tab <?= $tab === 'notificacoes' ? 'active' : '' ?>"><i class="fas fa-bullhorn"></i> Notificações</a>
     </div>
 
 <?php if ($tab === 'dashboard'): ?>
@@ -857,6 +858,117 @@ $sem_senha = $total_usuarios - $com_senha;
         }
     }
     </script>
+
+<?php elseif ($tab === 'notificacoes'): ?>
+    <?php
+    $api_url = 'https://tecnoficina.com.br/sistema/notificacoes_api.php';
+    $ADMIN_PASS_API = 'Rodin#6691&2814$TO';
+    $msg_notificacao = '';
+    $erro_notificacao = '';
+
+    if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['enviar_notificacao'])) {
+        $dados = [
+            'action' => 'notificar',
+            'senha'  => $ADMIN_PASS_API,
+            'slug'   => trim($_POST['n_slug'] ?? ''),
+            'nome'   => trim($_POST['n_nome'] ?? ''),
+            'versao' => trim($_POST['n_versao'] ?? ''),
+            'titulo' => trim($_POST['n_titulo'] ?? ''),
+            'texto'  => trim($_POST['n_texto'] ?? ''),
+            'link'   => trim($_POST['n_link'] ?? '')
+        ];
+        $ctx = stream_context_create(['http' => [
+            'method' => 'POST',
+            'header' => "Content-type: application/x-www-form-urlencoded\r\n",
+            'content' => http_build_query($dados),
+            'timeout' => 30
+        ]]);
+        $resposta = @file_get_contents($api_url, false, $ctx);
+        $json = $resposta ? json_decode($resposta, true) : null;
+        if ($json && !empty($json['success'])) {
+            $msg_notificacao = $json['message'];
+        } else {
+            $erro_notificacao = ($json['message'] ?? 'Falha ao chamar a API de notificações') . ($json['motivo'] === 'sem_mudanca' ? ' (regra: versão já notificada)' : '');
+        }
+    }
+
+    $status = @json_decode(@file_get_contents($api_url . '?action=status&senha=' . urlencode($ADMIN_PASS_API)), true);
+    $historico = @json_decode(@file_get_contents($api_url . '?action=historico&senha=' . urlencode($ADMIN_PASS_API)), true);
+    ?>
+
+    <h3 style="margin-bottom:12px;color:#00E5FF;"><i class="fas fa-bullhorn"></i> Publicar novidade</h3>
+    <p style="color:#888;margin-bottom:16px;">Publica um tópico no fórum (categoria Novidades) e envia e-mail aos membros do clube. Só dispara se a <strong>versão</strong> for diferente da última notificada — correções pontuais que não mudam a versão são ignoradas.</p>
+
+    <?php if ($msg_notificacao): ?><div class="msg-ok" style="background:rgba(0,200,83,.12);color:#69F0AE;padding:12px;border-radius:8px;margin-bottom:16px;"><i class="fas fa-check-circle"></i> <?= htmlspecialchars($msg_notificacao) ?></div><?php endif; ?>
+    <?php if ($erro_notificacao): ?><div style="background:rgba(255,82,82,.12);color:#FF8A80;padding:12px;border-radius:8px;margin-bottom:16px;"><i class="fas fa-exclamation-circle"></i> <?= htmlspecialchars($erro_notificacao) ?></div><?php endif; ?>
+
+    <form method="POST" style="background:#1a1a2e;border:1px solid #2a2a4a;border-radius:10px;padding:20px;margin-bottom:24px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+            <div>
+                <label style="color:#888;font-size:.85rem;">Slug do programa (ex.: senes)</label>
+                <input type="text" name="n_slug" required style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
+            </div>
+            <div>
+                <label style="color:#888;font-size:.85rem;">Nome (ex.: Senes)</label>
+                <input type="text" name="n_nome" required style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
+            </div>
+            <div>
+                <label style="color:#888;font-size:.85rem;">Versão (ex.: v1.1.0)</label>
+                <input type="text" name="n_versao" required style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
+            </div>
+            <div>
+                <label style="color:#888;font-size:.85rem;">Link de download</label>
+                <input type="text" name="n_link" style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
+            </div>
+        </div>
+        <div style="margin-bottom:12px;">
+            <label style="color:#888;font-size:.85rem;">Título do tópico (ex.: Senes v1.1.0)</label>
+            <input type="text" name="n_titulo" required style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
+        </div>
+        <div style="margin-bottom:12px;">
+            <label style="color:#888;font-size:.85rem;">Texto da novidade (o que mudou)</label>
+            <textarea name="n_texto" rows="5" required style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;"></textarea>
+        </div>
+        <button type="submit" name="enviar_notificacao" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Publicar novidade</button>
+    </form>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+        <div style="background:#1a1a2e;border:1px solid #2a2a4a;border-radius:10px;padding:20px;">
+            <h3 style="margin-bottom:12px;color:#00E5FF;"><i class="fas fa-tags"></i> Últimas versões notificadas</h3>
+            <table>
+                <thead><tr><th>Programa</th><th>Versão notificada</th><th>Data</th></tr></thead>
+                <tbody>
+                <?php if ($status && !empty($status['programas'])): foreach ($status['programas'] as $p): ?>
+                    <tr>
+                        <td><strong><?= htmlspecialchars($p['nome']) ?></strong> <span style="color:#666;">(<?= htmlspecialchars($p['slug']) ?>)</span></td>
+                        <td><?= htmlspecialchars($p['versao_notificada']) ?></td>
+                        <td style="font-size:.75rem;"><?= substr($p['notificado_em'], 0, 16) ?></td>
+                    </tr>
+                <?php endforeach; else: ?>
+                    <tr><td colspan="3" class="vazio">Nenhuma versão notificada ainda.</td></tr>
+                <?php endif; ?>
+                </tbody>
+            </table>
+        </div>
+        <div style="background:#1a1a2e;border:1px solid #2a2a4a;border-radius:10px;padding:20px;">
+            <h3 style="margin-bottom:12px;color:#00E5FF;"><i class="fas fa-history"></i> Histórico de notificações</h3>
+            <table>
+                <thead><tr><th>Programa</th><th>Versão</th><th>Detalhes</th><th>Data</th></tr></thead>
+                <tbody>
+                <?php if ($historico && !empty($historico['historico'])): foreach (array_slice($historico['historico'], 0, 10) as $h): ?>
+                    <tr>
+                        <td><?= htmlspecialchars($h['slug']) ?></td>
+                        <td><?= htmlspecialchars($h['versao']) ?></td>
+                        <td style="font-size:.75rem;"><?= htmlspecialchars($h['detalhes']) ?></td>
+                        <td style="font-size:.75rem;"><?= substr($h['criado_em'], 0, 16) ?></td>
+                    </tr>
+                <?php endforeach; else: ?>
+                    <tr><td colspan="4" class="vazio">Nenhuma notificação enviada.</td></tr>
+                <?php endif; ?>
+                </tbody>
+            </table>
+        </div>
+    </div>
 
 <?php endif; ?>
 </div>

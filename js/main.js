@@ -345,17 +345,18 @@ document.addEventListener('DOMContentLoaded', function() {
             submitBtn.classList.add('loading');
 
             const subjectLabels = {
-                'hermes': 'DÃºvida sobre Hermes Messenger',
-                'arbor': 'DÃºvida sobre Navigatio Arbor',
-                'killzap': 'DÃºvida sobre KillZap',
-                'aleator': 'DÃºvida sobre Aleator',
-                'suporte': 'Suporte tÃ©cnico',
-                'orcamento': 'Solicitar orÃ§amento',
+                'hermes': 'Dúvida sobre Hermes Messenger',
+                'arbor': 'Dúvida sobre Navigatio Arbor',
+                'killzap': 'Dúvida sobre KillZap',
+                'aleator': 'Dúvida sobre Aleator',
+                'senes': 'Dúvida sobre Senes',
+                'suporte': 'Suporte técnico',
+                'orcamento': 'Solicitar orçamento',
                 'outro': 'Outro assunto'
             };
 
             const subjectText = subjectLabels[subject] || 'Contato via site';
-            const whatsappText = `OlÃ¡! Me chamo ${name}.%0A%0A**Assunto:** ${subjectText}%0A**E-mail:** ${email}%0A%0A${message}`;
+            const whatsappText = `Olá! Me chamo ${name}.%0A%0A**Assunto:** ${subjectText}%0A**E-mail:** ${email}%0A%0A${message}`;
             const whatsappUrl = `https://wa.me/5521989755488?text=${whatsappText}`;
 
             // Simulate send delay

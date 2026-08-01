@@ -94,7 +94,7 @@ if ($action === 'listar') {
       LIMIT 50
     ");
   } else {
-    $result = $db->query("
+    $stmt = $db->prepare("
       SELECT 
         t.id, t.titulo, t.descricao, t.autor,
         SUBSTR(t.autor, 1, 1) as autor_inicial,
@@ -108,7 +108,8 @@ if ($action === 'listar') {
       ORDER BY t.criado_em DESC
       LIMIT 50
     ");
-    $result->bindValue(1, $categoria, SQLITE3_TEXT);
+    $stmt->bindValue(1, $categoria, SQLITE3_TEXT);
+    $result = $stmt->execute();
   }
   
   $topicos = [];

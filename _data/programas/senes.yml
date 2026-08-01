@@ -1,0 +1,35 @@
+id: senes
+nome: Senes
+slug: senes
+categoria: destaque
+descricao_curta: "Controle parental para Android: bloqueie apps e sites, limite o tempo de uso e impeça fugas pelo botão Home."
+descricao_longa: O Senes é um aplicativo Android de controle parental e proteção de foco. Com ele, você define quais aplicativos e sites podem ser usados, bloqueia ações perigosas automaticamente e impede que a criança ou o usuário saia do modo protegido pelo botão Home. Tudo protegido por senha (PIN) e com registro de atividades.
+icone: fas fa-shield-heart
+cor_icone: '#FF7043'
+features:
+  - Bloqueio de aplicativos e sites por lista segura
+  - Impede cliques em links, publicações e seguir automaticamente
+  - Botão Home travado: o Senes vira a tela inicial
+  - Saída somente com PIN do responsável
+  - Registro de atividades e tentativas bloqueadas
+download_url: https://github.com/edmarkes/TecnOficina-Programas/releases/download/v1.0.0-beta/Senes.apk
+versao: v1.0.0-beta
+trial: true
+tipo_preco: unico
+preco_exibe: R$ 6
+preco_label: / 12 meses (valor único)
+preco_valor: 6
+whatsapp_text: Olá! Gostaria de adquirir o Senes (R$ 6,00 por 12 meses)
+pagina: pages/senes.html
+planos:
+  - id: 360d
+    nome: 12 Meses
+    preco: 6
+    periodo: valor único - 12 meses de uso
+    destaque: true
+    whatsapp_text: Olá! Gostaria de adquirir o Senes - Licença de 12 meses (R$6)
+bulk_discount:
+  enabled: false
+  starting_discount: 0.00
+  increment: 0.00
+  max_discount: 0.00

@@ -28,7 +28,7 @@ $nome = $_SESSION['usuario_nome'] ?? '';
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T36XSRLDF6');</script>
 <style>
-.ac-header { text-align: center; padding: 40px 0 20px; }
+.ac-header { text-align: center; padding: 120px 0 20px; }
 .ac-header h1 { font-size: 2rem; margin-bottom: 8px; }
 .ac-header p { color: var(--text-secondary); }
 .ac-login-box { max-width: 420px; margin: 40px auto; background: var(--bg-card); border-radius: var(--border-radius-lg); padding: 40px; border: 1px solid var(--border-color); }
@@ -63,11 +63,19 @@ $nome = $_SESSION['usuario_nome'] ?? '';
 <header class="navbar"><div class="container">
 <a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
 <ul class="nav-menu" id="navMenu">
-<li><a href="index.html">Início</a></li>
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li>
+<li><a href="loja.html">Loja</a></li>
+<li><a href="index.html#contato">Contato</a></li>
 <li><a href="login.html">Entrar</a></li>
+<li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
 <li class="nav-footer-link"><a href="clube-membros.html">Membros</a></li>
 <li class="nav-footer-link"><a href="doar.html">Doações</a></li>
-<li class="nav-footer-link"><a href="contato.html">Contato</a></li>
+<li class="nav-footer-link"><a href="avaliacoes.html">Avaliações</a></li>
+<li class="nav-footer-link"><a href="parceiros.html">Parceiros</a></li>
+<li class="nav-footer-link"><a href="forum.html">Fórum</a></li>
+<li class="nav-footer-link"><a href="depoimento.html">Depoimentos</a></li>
+<li class="nav-footer-link"><a href="precos.html">Preços</a></li>
+<li class="nav-footer-link"><a href="index.html#contato">Contato</a></li>
 </ul>
 <div class="nav-right">
 <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
@@ -102,8 +110,39 @@ $nome = $_SESSION['usuario_nome'] ?? '';
 <?php endif; ?>
 </main>
 
-<footer class="footer" style="margin-top:60px"><div class="container">
-<div class="footer-bottom"><p>&copy; 2026 TecnOficina — Todos os direitos reservados.</p></div>
+<footer class="footer"><div class="container">
+<div class="footer-navbar">
+<a href="clube-membros.html" class="fn-item fn-gold">Membros</a>
+<a href="doar.html" class="fn-item fn-primary">Doações</a>
+<a href="avaliacoes.html" class="fn-item">Avaliações</a>
+<a href="parceiros.html" class="fn-item">Parceiros</a>
+<a href="forum.html" class="fn-item">Fórum</a>
+<a href="depoimento.html" class="fn-item">Depoimentos</a>
+<a href="precos.html" class="fn-item fn-primary">Preços</a>
+<a href="index.html#contato" class="fn-item">Contato</a>
+<a href="index.html#sobre" class="fn-item">Sobre</a>
+<a href="area-cliente.php" class="fn-item">Área do Cliente</a>
+</div>
+<div class="footer-extras">
+<div class="footer-social">
+<a href="https://wa.me/5521989755488" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="mailto:contato@tecnoficina.com.br" title="E-mail"><i class="fas fa-envelope"></i></a>
+<a href="https://www.instagram.com/tecnoficina4475/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+</div>
+<div class="footer-payments">
+<i class="fab fa-pix" title="PIX"></i>
+<i class="fab fa-cc-visa" title="Visa"></i>
+<i class="fab fa-cc-mastercard" title="Mastercard"></i>
+<i class="fas fa-barcode" title="Boleto"></i>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2026 TecnOficina — Todos os direitos reservados.</p>
+<p>Desenvolvido por Eduardo Marques | <a href="sistema/login.php" style="color: var(--text-muted); font-size: 0.8rem; text-decoration: none;">Admin</a> | <span style="color: var(--text-muted); font-size: 0.8rem;"><i class="fas fa-eye"></i>
+<span id="visitCount">...</span> | <i class="fas fa-users"></i>
+<span id="uniqueCount">...</span></span></p>
+</div>
 </div></footer>
 
 <script src="js/main.js?v=4"></script>

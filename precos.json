@@ -46,194 +46,6 @@
       "max_discount": 0.2
     }
   },
-  "collectio": {
-    "nome": "Collectio",
-    "preco_exibe": "A partir de R$ 30",
-    "planos": [
-      {
-        "id": "30d",
-        "nome": "30 Dias",
-        "preco": 30,
-        "periodo": "experimente por 1 mês",
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Collectio - Plano de 30 dias (R$30)"
-      },
-      {
-        "id": "90d",
-        "nome": "90 Dias",
-        "preco": 81,
-        "periodo": "economize R$ 9",
-        "economia": 9,
-        "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Collectio - Plano de 90 dias (R$81)"
-      },
-      {
-        "id": "180d",
-        "nome": "180 Dias",
-        "preco": 153,
-        "periodo": "6 meses - economize R$ 27",
-        "economia": 27,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Collectio - Plano de 180 dias (R$153)"
-      },
-      {
-        "id": "360d",
-        "nome": "360 Dias",
-        "preco": 270,
-        "periodo": "1 ano - economize R$ 90",
-        "economia": 90,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Collectio - Plano de 360 dias (R$270)"
-      }
-    ],
-    "bulk_discount": {
-      "enabled": true,
-      "starting_discount": 0.1,
-      "increment": 0.02,
-      "max_discount": 0.2
-    }
-  },
-  "compiladorm": {
-    "nome": "CompiladorM",
-    "preco_exibe": "A partir de R$ 25",
-    "planos": [
-      {
-        "id": "30d",
-        "nome": "30 Dias",
-        "preco": 25,
-        "periodo": "experimente por 1 mês",
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o CompiladorM - Plano de 30 dias (R$25)"
-      },
-      {
-        "id": "90d",
-        "nome": "90 Dias",
-        "preco": 68,
-        "periodo": "economize R$ 7",
-        "economia": 7,
-        "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o CompiladorM - Plano de 90 dias (R$68)"
-      },
-      {
-        "id": "180d",
-        "nome": "180 Dias",
-        "preco": 128,
-        "periodo": "6 meses - economize R$ 22",
-        "economia": 22,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o CompiladorM - Plano de 180 dias (R$128)"
-      },
-      {
-        "id": "360d",
-        "nome": "360 Dias",
-        "preco": 225,
-        "periodo": "1 ano - economize R$ 75",
-        "economia": 75,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o CompiladorM - Plano de 360 dias (R$225)"
-      }
-    ],
-    "bulk_discount": {
-      "enabled": true,
-      "starting_discount": 0.1,
-      "increment": 0.02,
-      "max_discount": 0.2
-    }
-  },
-  "dbfviewer": {
-    "nome": "DBF Viewer",
-    "preco_exibe": "A partir de R$ 20",
-    "planos": [
-      {
-        "id": "30d",
-        "nome": "30 Dias",
-        "preco": 20,
-        "periodo": "experimente por 1 mês",
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o DBF Viewer - Plano de 30 dias (R$20)"
-      },
-      {
-        "id": "90d",
-        "nome": "90 Dias",
-        "preco": 54,
-        "periodo": "economize R$ 6",
-        "economia": 6,
-        "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o DBF Viewer - Plano de 90 dias (R$54)"
-      },
-      {
-        "id": "180d",
-        "nome": "180 Dias",
-        "preco": 102,
-        "periodo": "6 meses - economize R$ 18",
-        "economia": 18,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o DBF Viewer - Plano de 180 dias (R$102)"
-      },
-      {
-        "id": "360d",
-        "nome": "360 Dias",
-        "preco": 180,
-        "periodo": "1 ano - economize R$ 60",
-        "economia": 60,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o DBF Viewer - Plano de 360 dias (R$180)"
-      }
-    ],
-    "bulk_discount": {
-      "enabled": true,
-      "starting_discount": 0.1,
-      "increment": 0.02,
-      "max_discount": 0.2
-    }
-  },
-  "gestorsites": {
-    "nome": "GestorSites",
-    "preco_exibe": "A partir de R$ 30",
-    "planos": [
-      {
-        "id": "30d",
-        "nome": "30 Dias",
-        "preco": 30,
-        "periodo": "experimente por 1 mês",
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o GestorSites - Plano de 30 dias (R$30)"
-      },
-      {
-        "id": "90d",
-        "nome": "90 Dias",
-        "preco": 81,
-        "periodo": "economize R$ 9",
-        "economia": 9,
-        "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o GestorSites - Plano de 90 dias (R$81)"
-      },
-      {
-        "id": "180d",
-        "nome": "180 Dias",
-        "preco": 153,
-        "periodo": "6 meses - economize R$ 27",
-        "economia": 27,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o GestorSites - Plano de 180 dias (R$153)"
-      },
-      {
-        "id": "360d",
-        "nome": "360 Dias",
-        "preco": 270,
-        "periodo": "1 ano - economize R$ 90",
-        "economia": 90,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o GestorSites - Plano de 360 dias (R$270)"
-      }
-    ],
-    "bulk_discount": {
-      "enabled": true,
-      "starting_discount": 0.1,
-      "increment": 0.02,
-      "max_discount": 0.2
-    }
-  },
   "hermes": {
     "nome": "Hermes Messenger",
     "preco_exibe": "A partir de R$ 25",
@@ -272,53 +84,6 @@
         "economia": 75,
         "destaque": false,
         "whatsapp_text": "Olá! Gostaria de adquirir o Hermes Messenger - Plano de 360 dias (R$225)"
-      }
-    ],
-    "bulk_discount": {
-      "enabled": true,
-      "starting_discount": 0.1,
-      "increment": 0.02,
-      "max_discount": 0.2
-    }
-  },
-  "instalatudo": {
-    "nome": "InstalaTudo",
-    "preco_exibe": "A partir de R$ 15",
-    "planos": [
-      {
-        "id": "30d",
-        "nome": "30 Dias",
-        "preco": 15,
-        "periodo": "experimente por 1 mês",
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o InstalaTudo - Plano de 30 dias (R$15)"
-      },
-      {
-        "id": "90d",
-        "nome": "90 Dias",
-        "preco": 41,
-        "periodo": "economize R$ 4",
-        "economia": 4,
-        "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o InstalaTudo - Plano de 90 dias (R$41)"
-      },
-      {
-        "id": "180d",
-        "nome": "180 Dias",
-        "preco": 77,
-        "periodo": "6 meses - economize R$ 13",
-        "economia": 13,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o InstalaTudo - Plano de 180 dias (R$77)"
-      },
-      {
-        "id": "360d",
-        "nome": "360 Dias",
-        "preco": 135,
-        "periodo": "1 ano - economize R$ 45",
-        "economia": 45,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o InstalaTudo - Plano de 360 dias (R$135)"
       }
     ],
     "bulk_discount": {
@@ -413,6 +178,53 @@
         "economia": 60,
         "destaque": false,
         "whatsapp_text": "Olá! Gostaria de adquirir o Navigatio Arbor - Plano de 360 dias (R$180)"
+      }
+    ],
+    "bulk_discount": {
+      "enabled": true,
+      "starting_discount": 0.1,
+      "increment": 0.02,
+      "max_discount": 0.2
+    }
+  },
+  "senes": {
+    "nome": "Senes",
+    "preco_exibe": "A partir de R$ 12",
+    "planos": [
+      {
+        "id": "30d",
+        "nome": "30 Dias",
+        "preco": 12,
+        "periodo": "experimente por 1 mês",
+        "destaque": false,
+        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 30 dias (R$12)"
+      },
+      {
+        "id": "90d",
+        "nome": "90 Dias",
+        "preco": 32,
+        "periodo": "economize R$ 4",
+        "economia": 4,
+        "destaque": true,
+        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 90 dias (R$32)"
+      },
+      {
+        "id": "180d",
+        "nome": "180 Dias",
+        "preco": 61,
+        "periodo": "6 meses - economize R$ 11",
+        "economia": 11,
+        "destaque": false,
+        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 180 dias (R$61)"
+      },
+      {
+        "id": "360d",
+        "nome": "360 Dias",
+        "preco": 108,
+        "periodo": "1 ano - economize R$ 36",
+        "economia": 36,
+        "destaque": false,
+        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 360 dias (R$108)"
       }
     ],
     "bulk_discount": {

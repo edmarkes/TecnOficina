@@ -9,6 +9,7 @@
 <meta name="description" content="TecnOficina - Soluções inteligentes em tecnologia. Programas profissionais para facilitar seu dia a dia.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.png">
 <title>TecnOficina - Soluções em Tecnologia</title>
+<link rel="canonical" href="https://tecnoficina.com.br/">
 <meta property="og:title" content="TecnOficina - Soluções em Tecnologia">
 <meta property="og:description" content="TecnOficina - Soluções inteligentes em tecnologia. Programas profissionais para facilitar seu dia a dia.">
 <meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
@@ -22,8 +23,8 @@
 
 <!-- Tema inline: evita flash ao carregar -->
 <script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
-<link rel="stylesheet" href="css/style.css?v=12">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=15">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T36XSRLDF6"></script>
@@ -250,6 +251,7 @@
 <option value="arbor">Dúvida sobre Navigatio Arbor</option>
 <option value="killzap">Dúvida sobre KillZap</option>
 <option value="aleator">Dúvida sobre Aleator</option>
+<option value="senes">Dúvida sobre Senes</option>
 <option value="suporte">Suporte técnico</option>
 <option value="orçamento">Solicitar orçamento</option>
 <option value="outro">Outro assunto</option>
@@ -356,7 +358,7 @@ fetch('dados.json?_='+Date.now())
       if (p.tipo_preco === 'gratuito') downloadText = 'Download Grátis';
       if (p.tipo_preco === 'fixo') downloadText = 'Download';
 
-      html += '<div class="program-card reveal">' +
+      html += '<div class="program-card reveal visible">' +
         '<div class="program-icon" style="background: ' + bg + '; color: ' + color + ';">' +
         '<i class="' + (p.icone || 'fas fa-code') + '"></i></div>' +
         '<h3>' + p.nome + '</h3>' +

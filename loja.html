@@ -9,6 +9,7 @@
 <meta name="description" content="Loja TecnOficina - Computadores montados com componentes de qualidade.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.png">
 <title>Loja de Computadores - TecnOficina</title>
+<link rel="canonical" href="https://tecnoficina.com.br/loja.html">
 <meta property="og:title" content="Loja de Computadores - TecnOficina">
 <meta property="og:description" content="Loja TecnOficina - Computadores montados com componentes de qualidade.">
 <meta property="og:image" content="https://tecnoficina.com.br/assets/logo.png">
@@ -21,8 +22,8 @@
 <meta name="twitter:image" content="https://tecnoficina.com.br/assets/logo.png">
 
 <script>(function(){var t=localStorage.getItem('tecnoficina-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
-<link rel="stylesheet" href="css/style.css?v=12">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=15">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>         .loja-banner { text-align: center; padding: 40px 0; }         .loja-banner h1 { font-size: 2rem; margin-bottom: 8px; }         .loja-banner p { color: var(--text-secondary); max-width: 600px; margin: 0 auto; }         .pc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; margin-bottom: 48px; }         .pc-card { background: var(--bg-card); border-radius: var(--border-radius-lg); padding: 32px; border: 1px solid var(--border-color); transition: var(--transition); display: flex; flex-direction: column; }         .pc-card:hover { transform: translateY(-5px); border-color: rgba(0,229,255,0.2); box-shadow: var(--shadow-md); }         .pc-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }         .pc-tag { font-size: 0.75rem; padding: 4px 10px; border-radius: 20px; font-weight: 600; }         .pc-tag.disponivel { background: rgba(0,230,118,0.15); color: #00E676; }         .pc-tag.indisponivel { background: rgba(255,82,82,0.15); color: #FF5252; }         .pc-nivel { font-size: 0.75rem; padding: 4px 10px; border-radius: 20px; font-weight: 600; background: rgba(0,229,255,0.1); color: var(--primary); }         .tag-entrada { background: rgba(0,229,255,0.1); color: #00E5FF; }         .tag-basico { background: rgba(0,230,118,0.1); color: #00E676; }         .tag-intermediario { background: rgba(255,193,7,0.1); color: #FFC107; }         .tag-avancado { background: rgba(255,152,0,0.1); color: #FF9800; }         .tag-performance { background: rgba(255,82,82,0.1); color: #FF5252; }         .pc-nome { font-size: 1.3rem; margin-bottom: 8px; }         .pc-desc { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px; flex-grow: 1; }         .pc-especs { display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }         .spec-item { display: flex; justify-content: space-between; gap: 8px; font-size: 0.85rem; padding: 6px 0; border-bottom: 1px solid var(--border-color); }         .spec-item:last-child { border-bottom: none; }         .spec-label { color: var(--text-muted); white-space: nowrap; }         .spec-value { color: var(--text-primary); text-align: right; }         .pc-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid var(--border-color); }         .pc-preco { font-size: 1.5rem; font-weight: 800; color: var(--primary); }         .pc-preco-breakdown { display: flex; justify-content: space-between; font-size: 0.8rem; padding: 12px 0; border-top: 1px solid var(--border-color); color: var(--text-muted); }         .pc-preco-breakdown .total { font-weight: 700; color: var(--primary); font-size: 0.95rem; }         .perifericos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px; }         .perif-card { background: var(--bg-card); border-radius: var(--border-radius); padding: 20px; border: 1px solid var(--border-color); text-align: center; }         .perif-cat { display: block; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px; }         .perif-sug { font-size: 0.9rem; color: var(--text-secondary); }         .aviso-lab { text-align: center; background: rgba(255,193,7,0.1); border: 1px solid rgba(255,193,7,0.2); border-radius: 8px; padding: 12px 24px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 32px; display: inline-block; }         @media (max-width: 768px) {             .pc-grid { grid-template-columns: 1fr; }             .pc-footer { flex-direction: column; gap: 12px; align-items: stretch; text-align: center; }             .pc-preco-breakdown { flex-direction: column; align-items: center; gap: 4px; }         }     </style>
 <!-- Google Analytics -->
@@ -59,6 +60,10 @@
 <i class="fas fa-sun icon-sun"></i>
 <i class="fas fa-moon icon-moon"></i>
 </button>
+<button class="cart-btn" id="cartBtn" aria-label="Abrir carrinho">
+<i class="fas fa-shopping-cart"></i>
+<span class="cart-count" id="cartCount">0</span>
+</button>
 <div class="menu-toggle" id="menuToggle">
 <i class="fas fa-bars"></i>
 </div>
@@ -89,106 +94,9 @@
 <h1>Nossos Modelos</h1>
 <p>Montamos cada computador com peças selecionadas para garantir o melhor custo-benefício. Os periféricos (monitor, teclado, mouse, som) não estão inclusos — consulte nossas sugestões abaixo.</p>
 </div>
-<div class="pc-grid">
-<div class="pc-card reveal">
-<div class="pc-header">
-<span class="pc-tag disponivel">Disponível</span>
-<span class="pc-nivel tag-entrada">Básico</span>
-</div>
-<h3 class="pc-nome">TechStart</h3>
-<p class="pc-desc">Ideal para uso doméstico, navegação, estudos e escritório. Performance confiável para o dia a dia com possibilidade de upgrades futuros.</p>
-<div class="pc-especs">
-<div class="spec-item"><span class="spec-label">Processador</span><span class="spec-value">Intel Core i3-12100 (4.3GHz, 4C/8T, UHD 730)</span></div><div class="spec-item"><span class="spec-label">Placa-mãe</span><span class="spec-value">H610M DDR4 LGA 1700 (M.2 PCIe NVMe)</span></div><div class="spec-item"><span class="spec-label">Memória RAM</span><span class="spec-value">8GB DDR4 3200MHz (expansível até 32GB)</span></div><div class="spec-item"><span class="spec-label">Armazenamento</span><span class="spec-value">SSD 240GB SATA III</span></div><div class="spec-item"><span class="spec-label">Fonte</span><span class="spec-value">450W 80 Plus Bronze PFC Ativo</span></div><div class="spec-item"><span class="spec-label">Gabinete</span><span class="spec-value">Gabinete Office Micro-ATX + Cooler Box</span></div>
-</div>
-<div class="pc-preco-breakdown">
-<span>Peças: R$ 1.850</span>
-<span>Montagem: R$ 400</span>
-<span class="total">Total: R$ 2.250</span>
-</div>
-<div class="pc-footer">
-<a href="https://wa.me/5521989755488?text=Ol%C3%A1%21+Gostaria+de+adquirir+o+TechStart" target="_blank" class="btn btn-success">
-<i class="fab fa-whatsapp"></i> Comprar                     </a>
-</div>
-</div>
-<div class="pc-card reveal">
-<div class="pc-header">
-<span class="pc-tag disponivel">Disponível</span>
-<span class="pc-nivel tag-basico">Intermediário</span>
-</div>
-<h3 class="pc-nome">TechHome</h3>
-<p class="pc-desc">Perfeito para multitarefa avançada, home office intenso e planilhas pesadas. Equilíbrio entre custo e desempenho.</p>
-<div class="pc-especs">
-<div class="spec-item"><span class="spec-label">Processador</span><span class="spec-value">Intel Core i5-12400 (4.4GHz, 6C/12T, UHD 730)</span></div><div class="spec-item"><span class="spec-label">Placa-mãe</span><span class="spec-value">B660M / B760M DDR4 LGA 1700 (2x M.2 NVMe)</span></div><div class="spec-item"><span class="spec-label">Memória RAM</span><span class="spec-value">16GB DDR4 3200MHz Dual Channel (2x8GB)</span></div><div class="spec-item"><span class="spec-label">Armazenamento</span><span class="spec-value">SSD 512GB M.2 NVMe PCIe 3.0/4.0 (~3000MB/s)</span></div><div class="spec-item"><span class="spec-label">Fonte</span><span class="spec-value">550W 80 Plus Bronze PFC Ativo</span></div><div class="spec-item"><span class="spec-label">Gabinete</span><span class="spec-value">Gabinete Mid-Tower Mesh + Air Cooler 120mm</span></div>
-</div>
-<div class="pc-preco-breakdown">
-<span>Peças: R$ 2.630</span>
-<span>Montagem: R$ 400</span>
-<span class="total">Total: R$ 3.030</span>
-</div>
-<div class="pc-footer">
-<a href="https://wa.me/5521989755488?text=Ol%C3%A1%21+Gostaria+de+adquirir+o+TechHome" target="_blank" class="btn btn-success">
-<i class="fab fa-whatsapp"></i> Comprar                     </a>
-</div>
-</div>
-<div class="pc-card reveal">
-<div class="pc-header">
-<span class="pc-tag disponivel">Disponível</span>
-<span class="pc-nivel tag-intermediario">Profissional</span>
-</div>
-<h3 class="pc-nome">TechWork</h3>
-<p class="pc-desc">Para profissionais que precisam de desempenho em edição de vídeo, CAD, engenharia e desenvolvimento de software.</p>
-<div class="pc-especs">
-<div class="spec-item"><span class="spec-label">Processador</span><span class="spec-value">Intel Core i5-13400 (4.6GHz, 10C/16T, UHD 730)</span></div><div class="spec-item"><span class="spec-label">Placa-mãe</span><span class="spec-value">B760M DDR4/DDR5 (4 slots, VRM robusto)</span></div><div class="spec-item"><span class="spec-label">Memória RAM</span><span class="spec-value">32GB DDR5 5600MHz (2x16GB, expansível até 128GB)</span></div><div class="spec-item"><span class="spec-label">Armazenamento</span><span class="spec-value">SSD 1TB M.2 NVMe PCIe 4.0 (~5000MB/s)</span></div><div class="spec-item"><span class="spec-label">Placa de Vídeo</span><span class="spec-value">NVIDIA GeForce RTX 3050 6GB GDDR6</span></div><div class="spec-item"><span class="spec-label">Fonte</span><span class="spec-value">600W 80 Plus Bronze PFC Ativo</span></div><div class="spec-item"><span class="spec-label">Gabinete</span><span class="spec-value">Gabinete ATX Mesh 3x Fans + Air Cooler Dual-Fan</span></div>
-</div>
-<div class="pc-preco-breakdown">
-<span>Peças: R$ 5.200</span>
-<span>Montagem: R$ 400</span>
-<span class="total">Total: R$ 5.600</span>
-</div>
-<div class="pc-footer">
-<a href="https://wa.me/5521989755488?text=Ol%C3%A1%21+Gostaria+de+adquirir+o+TechWork" target="_blank" class="btn btn-success">
-<i class="fab fa-whatsapp"></i> Comprar                     </a>
-</div>
-</div>
-<div class="pc-card reveal">
-<div class="pc-header">
-<span class="pc-tag disponivel">Disponível</span>
-<span class="pc-nivel tag-avancado">Gamer</span>
-</div>
-<h3 class="pc-nome">TechPro</h3>
-<p class="pc-desc">Para gamers e entusiastas. Roda jogos AAA em alta taxa de quadros com Ray Tracing e DLSS.</p>
-<div class="pc-especs">
-<div class="spec-item"><span class="spec-label">Processador</span><span class="spec-value">Intel Core i7-13700F (5.4GHz, 16C/24T)</span></div><div class="spec-item"><span class="spec-label">Placa-mãe</span><span class="spec-value">B760 / Z790 DDR5 LGA 1700 (Wi-Fi 6E, PCIe 5.0)</span></div><div class="spec-item"><span class="spec-label">Memória RAM</span><span class="spec-value">64GB DDR5 5600MHz High-Speed (2x32GB)</span></div><div class="spec-item"><span class="spec-label">Armazenamento</span><span class="spec-value">2x SSD 1TB M.2 NVMe PCIe 4.0 (~7000MB/s)</span></div><div class="spec-item"><span class="spec-label">Placa de Vídeo</span><span class="spec-value">NVIDIA GeForce RTX 4060 Ti 8GB GDDR6</span></div><div class="spec-item"><span class="spec-label">Fonte</span><span class="spec-value">750W 80 Plus Gold Modular (PCIe 5.0)</span></div><div class="spec-item"><span class="spec-label">Gabinete</span><span class="spec-value">Gabinete Aquário ARGB + Water Cooler 240mm</span></div>
-</div>
-<div class="pc-preco-breakdown">
-<span>Peças: R$ 10.220</span>
-<span>Montagem: R$ 400</span>
-<span class="total">Total: R$ 10.620</span>
-</div>
-<div class="pc-footer">
-<a href="https://wa.me/5521989755488?text=Ol%C3%A1%21+Gostaria+de+adquirir+o+TechPro" target="_blank" class="btn btn-success">
-<i class="fab fa-whatsapp"></i> Comprar                     </a>
-</div>
-</div>
-<div class="pc-card reveal">
-<div class="pc-header">
-<span class="pc-tag disponivel">Disponível</span>
-<span class="pc-nivel tag-performance">Servidor</span>
-</div>
-<h3 class="pc-nome">TechUltra</h3>
-<p class="pc-desc">Servidor de alto desempenho para pequenas e médias empresas. Ideal para arquivos, ERP e banco de dados.</p>
-<div class="pc-especs">
-<div class="spec-item"><span class="spec-label">Processador</span><span class="spec-value">Intel Core i7-13700 / Xeon E (5.2GHz, 16C/24T, vPro)</span></div><div class="spec-item"><span class="spec-label">Placa-mãe</span><span class="spec-value">Workstation W680 / Z790 DDR5 (Dual LAN 2.5G)</span></div><div class="spec-item"><span class="spec-label">Memória RAM</span><span class="spec-value">64GB DDR5 5200MHz Server Grade (2x32GB, ECC)</span></div><div class="spec-item"><span class="spec-label">Armazenamento 1</span><span class="spec-value">2x SSD 1TB NVMe Datacenter (RAID 1 - espelhamento)</span></div><div class="spec-item"><span class="spec-label">Armazenamento 2</span><span class="spec-value">HD 2TB SATA III Enterprise 7200RPM (Backup)</span></div><div class="spec-item"><span class="spec-label">Rede</span><span class="spec-value">Placa PCIe Dual Port 2.5GbE / 1GbE Intel</span></div><div class="spec-item"><span class="spec-label">Fonte</span><span class="spec-value">650W 80 Plus Gold Server Grade (24/7)</span></div><div class="spec-item"><span class="spec-label">Gabinete</span><span class="spec-value">Gabinete Server 4U + Air Cooler Heavy Duty</span></div>
-</div>
-<div class="pc-preco-breakdown">
-<span>Peças: R$ 8.760</span>
-<span>Montagem: R$ 400</span>
-<span class="total">Total: R$ 9.160</span>
-</div>
-<div class="pc-footer">
-<a href="https://wa.me/5521989755488?text=Ol%C3%A1%21+Gostaria+de+adquirir+o+TechUltra" target="_blank" class="btn btn-success">
-<i class="fab fa-whatsapp"></i> Comprar                     </a>
-</div>
+<div class="pc-grid" id="pcGrid">
+<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--text-secondary);">
+<i class="fas fa-spinner fa-spin"></i> Carregando produtos...
 </div>
 </div>
 </div>
@@ -215,6 +123,68 @@
 </div>
 </div>
 </section>
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-header">
+    <h3><i class="fas fa-shopping-cart"></i> Carrinho</h3>
+    <button onclick="toggleCart()">&times;</button>
+  </div>
+  <div class="cart-drawer-items" id="cartItems">
+    <p style="text-align:center;padding:40px;color:var(--text-muted);">Carregando...</p>
+  </div>
+</div>
+
+<div class="chk-overlay" id="checkoutOverlay" onclick="closeCheckout()"></div>
+<div class="chk-modal" id="checkoutModal">
+  <div class="chk-modal-header">
+    <h3><i class="fas fa-credit-card"></i> Finalizar Pedido</h3>
+    <button onclick="closeCheckout()">&times;</button>
+  </div>
+  <div class="chk-body">
+    <div class="chk-summary" id="checkoutSummary"></div>
+    <div class="chk-tabs">
+      <button class="chk-tab active" data-method="pix" onclick="switchTab('pix')"><i class="fas fa-qrcode"></i> PIX</button>
+      <button class="chk-tab" data-method="card" onclick="switchTab('card')"><i class="fas fa-credit-card"></i> Cartão</button>
+      <button class="chk-tab" data-method="boleto" onclick="switchTab('boleto')"><i class="fas fa-barcode"></i> Boleto</button>
+    </div>
+    <div class="chk-panels">
+      <div class="chk-panel active" id="chkPanelPix">
+        <div id="pixQRCode"></div>
+        <div class="chk-pix-value" id="pixValue" style="text-align:center;font-size:1.5rem;font-weight:700;margin:12px 0"></div>
+        <div class="chk-pix-copy">
+          <input type="text" id="pixCodeDisplay" readonly onclick="this.select()">
+          <button onclick="copiarPix()"><i class="fas fa-copy"></i> Copiar</button>
+        </div>
+        <div id="pixStatus" style="text-align:center;margin:8px 0"></div>
+        <button class="chk-btn-mock" onclick="simularPagamentoPix()"><i class="fas fa-check-circle"></i> Simular Pagamento PIX</button>
+      </div>
+      <div class="chk-panel" id="chkPanelCard">
+        <div class="chk-card-form">
+          <div class="chk-field"><label>Nome no Cartão</label><input type="text" id="chkCardName" placeholder="Como está no cartão"></div>
+          <div class="chk-field"><label>Número do Cartão</label><input type="text" id="chkCardNumber" placeholder="0000 0000 0000 0000" oninput="maskCardNumber(this)" maxlength="19"></div>
+          <div class="chk-field-row">
+            <div class="chk-field"><label>Validade</label><input type="text" id="chkCardExpiry" placeholder="MM/AA" oninput="maskExpiry(this)" maxlength="5"></div>
+            <div class="chk-field"><label>CVV</label><input type="text" id="chkCardCVV" placeholder="123" oninput="maskCVV(this)" maxlength="4"></div>
+          </div>
+          <div class="chk-field"><label>Parcelas</label><div class="chk-parc-table" id="chkParcelas"></div></div>
+          <div id="cardStatus"></div>
+          <button class="chk-btn-primary" onclick="processarCartao()"><i class="fas fa-lock"></i> Pagar</button>
+        </div>
+      </div>
+      <div class="chk-panel" id="chkPanelBoleto">
+        <div style="text-align:center;padding:20px;">
+          <i class="fas fa-barcode" style="font-size:64px;color:var(--primary);opacity:0.5;margin-bottom:12px;display:block"></i>
+          <div style="font-size:1.2rem;font-weight:700;margin-bottom:4px" id="boletoValue">R$ 0,00</div>
+          <div style="color:var(--text-muted);font-size:0.85rem;margin-bottom:12px">Vencimento: <span id="boletoDueDate">--</span></div>
+          <div class="chk-boleto-code" id="boletoCode">----</div>
+          <div id="boletoStatus" style="margin:8px 0"></div>
+          <button class="chk-btn-mock" onclick="downloadBoleto()"><i class="fas fa-download"></i> Baixar Boleto (simulação)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <footer class="footer">
 <div class="container">
 <div class="footer-navbar">
@@ -253,6 +223,7 @@
 </footer>
 <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
 <script src="js/main.js?v=4"></script>
+<script src="js/cart.js?v=4"></script>
 <script>     fetch('contador.php').then(r=>r.json()).then(d=>{         document.getElementById('visitCount').textContent = d.total.toLocaleString('pt-BR') + ' visita' + (d.total !== 1 ? 's' : '');         document.getElementById('uniqueCount').textContent = d.unicos_total.toLocaleString('pt-BR') + ' visitante' + (d.unicos_total !== 1 ? 's' : '');     }).catch(()=>{         document.getElementById('visitCount').textContent = '';         document.getElementById('uniqueCount').textContent = '';     });     </script>
 <!--x-->
 
