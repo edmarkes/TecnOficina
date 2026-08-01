@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
@@ -39,7 +39,7 @@
 <header class="navbar"><div class="container">
 <a href="index.html" class="logo"><img src="assets/logo.png" alt="TecnOficina" class="logo-img"></a>
 <ul class="nav-menu" id="navMenu">
-<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li><li><a href="loja.html">Loja</a></li><li><a href="index.html#contato">Contato</a></li><li><a href="login.html">Entrar</a></li>
+<li><a href="index.html#programas">Programas</a></li><li><a href="ferramentas/index.html">Ferramentas</a></li><li><a href="index.html#servicos">Serviços</a></li><li><a href="loja.html">Loja</a></li><li><a href="index.html#contato">Contato</a></li><li><a href="privacidade.html">Privacidade</a></li><li><a href="login.html">Entrar</a></li>
 <li class="nav-footer-link"><a href="area-cliente.php">Área do Cliente</a></li>
 </ul>
 <div class="nav-right"><button class="theme-toggle" id="themeToggle"><i class="fas fa-sun icon-sun"></i><i class="fas fa-moon icon-moon"></i></button>
@@ -109,6 +109,43 @@ fetch('dados.json?_='+Date.now())
     bulkHtml += '</div></div>';
   }
 
+  var shotsHtml = '';
+  if (p.screenshots && p.screenshots.length > 0) {
+    shotsHtml = '<h2 style=\"margin-top:32px;\">Capturas de Tela</h2><div class=\"screenshots\">';
+    p.screenshots.forEach(function(s){
+      shotsHtml += '<figure style=\"margin:0;\"><img src=\"'+s.url+'\" alt=\"'+s.caption+'\" loading=\"lazy\"><figcaption style=\"text-align:center;color:var(--text-muted);font-size:.85rem;margin-top:8px;\">'+s.caption+'</figcaption></figure>';
+    });
+    shotsHtml += '</div>';
+  }
+
+  var fl = p.ficha_loja || null;
+  var ft = p.ficha_tecnica || null;
+  var fichaHtml = '';
+  if (fl || ft) {
+    var rows = '';
+    if (fl) {
+      rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);width:200px;vertical-align:top;\"><strong>Título (loja)</strong></td><td style=\"padding:10px 0;\">'+fl.titulo+' <span style=\"color:var(--text-muted);font-size:.8rem;\">('+fl.titulo.length+'/30)</span></td></tr>';
+      rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);vertical-align:top;\"><strong>Descrição curta</strong></td><td style=\"padding:10px 0;\">'+fl.descricao_curta+' <span style=\"color:var(--text-muted);font-size:.8rem;\">('+fl.descricao_curta.length+'/80)</span></td></tr>';
+      var dlen = (fl.descricao_completa||'').length;
+      var dtext = (fl.descricao_completa||'').replace(/\n/g,'<br>');
+      rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);vertical-align:top;\"><strong>Descrição completa</strong></td><td style=\"padding:10px 0;\"><span style=\"color:var(--text-muted);font-size:.8rem;\">('+dlen+'/4000 caracteres)</span><details style=\"margin-top:8px;\"><summary style=\"cursor:pointer;color:#00E5FF;\">Ver texto completo da loja</summary><div style=\"background:var(--bg);border:1px solid var(--border-color);border-radius:8px;padding:12px;margin-top:8px;color:var(--text-secondary);font-size:.9rem;\">'+dtext+'</div></details></td></tr>';
+      if (fl.package_id) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Pacote (Package ID)</strong></td><td style=\"padding:10px 0;\"><code style=\"background:var(--bg);padding:2px 8px;border-radius:4px;\">'+fl.package_id+'</code></td></tr>';
+      if (fl.formato) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Formato</strong></td><td style=\"padding:10px 0;\">'+fl.formato+(fl.tamanho_mb?' — '+fl.tamanho_mb+' MB':'')+'</td></tr>';
+      if (fl.privacidade_url) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Política de Privacidade</strong></td><td style=\"padding:10px 0;\"><a href=\"'+fl.privacidade_url+'\" style=\"color:#00E5FF;\">'+fl.privacidade_url+'</a></td></tr>';
+    }
+    if (ft) {
+      if (ft.plataforma) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Plataforma</strong></td><td style=\"padding:10px 0;\">'+ft.plataforma+'</td></tr>';
+      if (ft.formato && !fl) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Formato</strong></td><td style=\"padding:10px 0;\">'+ft.formato+(ft.tamanho_mb?' — '+ft.tamanho_mb+' MB':'')+'</td></tr>';
+      if (ft.requisitos) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Requisitos</strong></td><td style=\"padding:10px 0;\">'+ft.requisitos+'</td></tr>';
+      if (ft.android_minimo) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Android mínimo</strong></td><td style=\"padding:10px 0;\">'+ft.android_minimo+'</td></tr>';
+      if (ft.target_sdk) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>API alvo</strong></td><td style=\"padding:10px 0;\">'+ft.target_sdk+'</td></tr>';
+      if (ft.arquiteturas) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Arquiteturas</strong></td><td style=\"padding:10px 0;\">'+ft.arquiteturas+'</td></tr>';
+      if (ft.loja) rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Loja de aplicativos</strong></td><td style=\"padding:10px 0;\">'+ft.loja+'</td></tr>';
+    }
+    rows += '<tr><td style=\"padding:10px 0;color:var(--text-muted);\"><strong>Versão</strong></td><td style=\"padding:10px 0;\">'+(p.versao||'-')+'</td></tr>';
+    fichaHtml = '<h2 style=\"margin-top:32px;\">Ficha Técnica / Dados de publicação</h2><div style=\"background:var(--bg-card);border:1px solid var(--border-color);border-radius:12px;padding:24px;\"><table style=\"width:100%;border-collapse:collapse;\">'+rows+'</table></div>';
+  }
+
   var html = '<section class=\"page-header has-wallpaper\"><div class=\"container\">'+
     '<a href=\"index.html#programas\" class=\"btn-back\"><i class=\"fas fa-arrow-left\"></i> Voltar</a>'+
     '<div class=\"breadcrumb\"><a href=\"index.html\">Inicio</a><i class=\"fas fa-chevron-right\"></i><span>'+p.nome+'</span></div>'+
@@ -121,7 +158,7 @@ fetch('dados.json?_='+Date.now())
     '<ul class=\"program-features\" style=\"margin-top:16px;\">'+feats+'</ul>'+
     (p.download_url?'<div style=\"margin-top:20px;\"><a href=\"'+p.download_url+'\" target=\"_blank\" class=\"btn btn-success\"><i class=\"fas fa-download\"></i> Download '+(p.trial?'Trial':'')+'</a></div>':'')+
     '</div><div class=\"detail-visual\"></div></div>'+
-    plansHtml + bulkHtml +
+    plansHtml + bulkHtml + shotsHtml + fichaHtml +
     '</div></section>';
 
   main.innerHTML = html;

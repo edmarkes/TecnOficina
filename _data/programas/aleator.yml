@@ -33,6 +33,15 @@ ficha_loja:
   privacidade_url: https://tecnoficina.com.br/privacidade.html
   formato: AAB
   tamanho_mb: 17.2
+screenshots:
+  - url: assets/screenshots/aleator_01_tela_principal.png
+    caption: Tela principal do Aleator
+  - url: assets/screenshots/aleator_02_jogo_megasena.png
+    caption: Gerador de jogos da Mega-Sena
+  - url: assets/screenshots/aleator_03_resultados.png
+    caption: Resultados em tempo real
+  - url: assets/screenshots/aleator_04_boloes.png
+    caption: Criação de bolões
 icone: fas fa-dice-d6
 cor_icone: '#FFC107'
 features:
