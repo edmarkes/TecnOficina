@@ -16,6 +16,15 @@
         "target_sdk": 36,
         "arquiteturas": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
+      "ficha_loja": {
+        "titulo": "Aleator - Apostas inteligentes",
+        "descricao_curta": "Números da sorte, bolões e resultados de loterias em tempo real.",
+        "descricao_completa": "O Aleator é o seu assistente de apostas em loterias brasileiras: Mega-Sena, Lotofácil, Quina, Dupla Sena, Mais Milionária e Dia de Sorte.\n\nRecursos:\n- Palpites aleatórios e estatísticos com um toque\n- Criação e gerenciamento de bolões\n- Resultados em tempo real com histórico de concursos\n- Lembretes antes do fechamento dos concursos\n- Grupos para dividir apostas com amigos\n- Prêmios acumulados exibidos automaticamente\n- 100% gratuito para testar, sem cadastro obrigatório\n- Funciona sem internet para palpites e jogos\n\nDesenvolvido pela TecnOficina, com interface moderna em Material Design, o Aleator transforma suas apostas em decisões mais inteligentes.\n",
+        "package_id": "com.rexaleator.app",
+        "privacidade_url": "https://tecnoficina.com.br/privacidade.html",
+        "formato": "AAB",
+        "tamanho_mb": 17.2
+      },
       "icone": "fas fa-dice-d6",
       "cor_icone": "#FFC107",
       "features": [
