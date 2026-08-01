@@ -4,6 +4,12 @@ slug: killzap
 categoria: destaque
 descricao_curta: Ferramenta definitiva para bloquear sites e aplicativos no Windows. Aumente sua produtividade eliminando distrações.
 descricao_longa: O KillZap é uma ferramenta de bloqueio de sites e aplicativos para Windows. Com um clique, você pode bloquear o acesso a redes sociais, aplicativos de mensagens e plataformas de vídeo — ajudando você e sua equipe a manterem o foco no que realmente importa.
+ficha_tecnica:
+  plataforma: Windows
+  formato: ZIP (executável .exe)
+  tamanho_mb: 31.8
+  requisitos: Windows 10 ou 11 (64 bits)
+  loja: Não se aplica (aplicativo nativo Windows)
 icone: fas fa-shield-halved
 cor_icone: '#FF5252'
 features:

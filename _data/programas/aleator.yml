@@ -4,6 +4,14 @@ slug: aleator
 categoria: destaque
 descricao_curta: Aplicativo Android completo para loterias, números da sorte, bolões e lembretes de sorteios.
 descricao_longa: O Aleator é um aplicativo Android completo para gerenciamento de loterias e números aleatórios. Com ele, você pode gerar números da sorte, criar e gerenciar bolões, acompanhar resultados de sorteios em tempo real e receber notificações antes do fechamento dos concursos.
+ficha_tecnica:
+  plataforma: Android
+  formato: APK
+  tamanho_mb: 18.4
+  pacote: com.rexaleator.app
+  android_minimo: Android 8.0 (API 26)
+  target_sdk: 36
+  arquiteturas: arm64-v8a, armeabi-v7a, x86, x86_64
 icone: fas fa-dice-d6
 cor_icone: '#FFC107'
 features:

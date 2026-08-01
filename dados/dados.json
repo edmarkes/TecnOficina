@@ -7,6 +7,15 @@
       "categoria": "destaque",
       "descricao_curta": "Aplicativo Android completo para loterias, números da sorte, bolões e lembretes de sorteios.",
       "descricao_longa": "O Aleator é um aplicativo Android completo para gerenciamento de loterias e números aleatórios. Com ele, você pode gerar números da sorte, criar e gerenciar bolões, acompanhar resultados de sorteios em tempo real e receber notificações antes do fechamento dos concursos.",
+      "ficha_tecnica": {
+        "plataforma": "Android",
+        "formato": "APK",
+        "tamanho_mb": 18.4,
+        "pacote": "com.rexaleator.app",
+        "android_minimo": "Android 8.0 (API 26)",
+        "target_sdk": 36,
+        "arquiteturas": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
       "icone": "fas fa-dice-d6",
       "cor_icone": "#FFC107",
       "features": [
@@ -76,6 +85,13 @@
       "categoria": "destaque",
       "descricao_curta": "Sistema de mensagens ponto a ponto para redes locais. Converse, ligue e compartilhe arquivos sem internet.",
       "descricao_longa": "O Hermes Messenger é um sistema de mensagens instantâneas ponto a ponto (P2P) projetado para funcionar exclusivamente em redes locais (LAN). Diferente de soluções como WhatsApp ou Telegram, o Hermes não depende de servidores externos nem de conexão com a internet — tudo acontece diretamente entre os computadores na sua rede.",
+      "ficha_tecnica": {
+        "plataforma": "Windows",
+        "formato": "ZIP (executável .exe)",
+        "tamanho_mb": 31.4,
+        "requisitos": "Windows 10 ou 11 (64 bits)",
+        "loja": "Não se aplica (aplicativo nativo Windows)"
+      },
       "icone": "fas fa-comments",
       "cor_icone": "#00E5FF",
       "features": [
@@ -145,6 +161,13 @@
       "categoria": "destaque",
       "descricao_curta": "Ferramenta definitiva para bloquear sites e aplicativos no Windows. Aumente sua produtividade eliminando distrações.",
       "descricao_longa": "O KillZap é uma ferramenta de bloqueio de sites e aplicativos para Windows. Com um clique, você pode bloquear o acesso a redes sociais, aplicativos de mensagens e plataformas de vídeo — ajudando você e sua equipe a manterem o foco no que realmente importa.",
+      "ficha_tecnica": {
+        "plataforma": "Windows",
+        "formato": "ZIP (executável .exe)",
+        "tamanho_mb": 31.8,
+        "requisitos": "Windows 10 ou 11 (64 bits)",
+        "loja": "Não se aplica (aplicativo nativo Windows)"
+      },
       "icone": "fas fa-shield-halved",
       "cor_icone": "#FF5252",
       "features": [
@@ -214,6 +237,13 @@
       "categoria": "destaque",
       "descricao_curta": "Navegador de pastas profissional com pré-visualização inteligente. Explore, organize e gerencie seus arquivos como nunca antes.",
       "descricao_longa": "O Navigatio Arbor é um navegador de pastas completo com recursos profissionais de pré-visualização. Diferente do Windows Explorer tradicional, ele permite visualizar o conteúdo de diversos tipos de arquivos diretamente na interface — sem precisar abrir programas externos.",
+      "ficha_tecnica": {
+        "plataforma": "Windows",
+        "formato": "ZIP (executável .exe)",
+        "tamanho_mb": 49.9,
+        "requisitos": "Windows 10 ou 11 (64 bits)",
+        "loja": "Não se aplica (aplicativo nativo Windows)"
+      },
       "icone": "fas fa-folder-tree",
       "cor_icone": "#00E676",
       "features": [

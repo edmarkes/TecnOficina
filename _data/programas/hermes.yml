@@ -4,6 +4,12 @@ slug: hermes
 categoria: destaque
 descricao_curta: Sistema de mensagens ponto a ponto para redes locais. Converse, ligue e compartilhe arquivos sem internet.
 descricao_longa: O Hermes Messenger é um sistema de mensagens instantâneas ponto a ponto (P2P) projetado para funcionar exclusivamente em redes locais (LAN). Diferente de soluções como WhatsApp ou Telegram, o Hermes não depende de servidores externos nem de conexão com a internet — tudo acontece diretamente entre os computadores na sua rede.
+ficha_tecnica:
+  plataforma: Windows
+  formato: ZIP (executável .exe)
+  tamanho_mb: 31.4
+  requisitos: Windows 10 ou 11 (64 bits)
+  loja: Não se aplica (aplicativo nativo Windows)
 icone: fas fa-comments
 cor_icone: '#00E5FF'
 features:

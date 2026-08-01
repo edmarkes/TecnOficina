@@ -4,6 +4,12 @@ slug: navigatio
 categoria: destaque
 descricao_curta: Navegador de pastas profissional com pré-visualização inteligente. Explore, organize e gerencie seus arquivos como nunca antes.
 descricao_longa: O Navigatio Arbor é um navegador de pastas completo com recursos profissionais de pré-visualização. Diferente do Windows Explorer tradicional, ele permite visualizar o conteúdo de diversos tipos de arquivos diretamente na interface — sem precisar abrir programas externos.
+ficha_tecnica:
+  plataforma: Windows
+  formato: ZIP (executável .exe)
+  tamanho_mb: 49.9
+  requisitos: Windows 10 ou 11 (64 bits)
+  loja: Não se aplica (aplicativo nativo Windows)
 icone: fas fa-folder-tree
 cor_icone: '#00E676'
 features:
