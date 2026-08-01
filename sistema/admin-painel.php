@@ -875,7 +875,8 @@ $sem_senha = $total_usuarios - $com_senha;
             'versao' => trim($_POST['n_versao'] ?? ''),
             'titulo' => trim($_POST['n_titulo'] ?? ''),
             'texto'  => trim($_POST['n_texto'] ?? ''),
-            'link'   => trim($_POST['n_link'] ?? '')
+            'link'   => trim($_POST['n_link'] ?? ''),
+            'tipo'   => trim($_POST['n_tipo'] ?? 'programa')
         ];
         $ctx = stream_context_create(['http' => [
             'method' => 'POST',
@@ -905,7 +906,16 @@ $sem_senha = $total_usuarios - $com_senha;
     <form method="POST" style="background:#1a1a2e;border:1px solid #2a2a4a;border-radius:10px;padding:20px;margin-bottom:24px;">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
             <div>
-                <label style="color:#888;font-size:.85rem;">Slug do programa (ex.: senes)</label>
+                <label style="color:#888;font-size:.85rem;">Tipo de novidade</label>
+                <select name="n_tipo" style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
+                    <option value="programa">Programa / App</option>
+                    <option value="servico">Serviço</option>
+                    <option value="ferramenta">Ferramenta</option>
+                    <option value="loja">Item da Loja</option>
+                </select>
+            </div>
+            <div>
+                <label style="color:#888;font-size:.85rem;">Slug (ex.: senes)</label>
                 <input type="text" name="n_slug" required style="width:100%;padding:10px;border:1px solid #333;border-radius:8px;background:#12121f;color:#e0e0e0;">
             </div>
             <div>

@@ -59,17 +59,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $telefone = SQLite3::escapeString($telefone);
   $assunto = SQLite3::escapeString($assunto);
   $mensagem = SQLite3::escapeString($mensagem);
-  
+  $newsletter = $aceita ? 1 : 0;
+
+  // Adicionar coluna newsletter se nao existir
+  @$db->exec("ALTER TABLE contatos ADD COLUMN newsletter INTEGER DEFAULT 0");
+
   // Inserir no banco
   $stmt = $db->prepare("
-    INSERT INTO contatos (nome, email, telefone, assunto, mensagem)
-    VALUES (?, ?, ?, ?, ?)
+    INSERT INTO contatos (nome, email, telefone, assunto, mensagem, newsletter)
+    VALUES (?, ?, ?, ?, ?, ?)
   ");
   $stmt->bindValue(1, $nome, SQLITE3_TEXT);
   $stmt->bindValue(2, $email, SQLITE3_TEXT);
   $stmt->bindValue(3, $telefone, SQLITE3_TEXT);
   $stmt->bindValue(4, $assunto, SQLITE3_TEXT);
   $stmt->bindValue(5, $mensagem, SQLITE3_TEXT);
+  $stmt->bindValue(6, $newsletter, SQLITE3_INTEGER);
   
   if ($stmt->execute()) {
     $contato_id = $db->lastInsertRowid();
