@@ -4,6 +4,27 @@ slug: senes
 categoria: destaque
 descricao_curta: "Controle parental para Android: bloqueie apps e sites, limite o tempo de uso e impeça fugas pelo botão Home."
 descricao_longa: O Senes é um aplicativo Android de controle parental e proteção de foco. Com ele, você define quais aplicativos e sites podem ser usados, bloqueia ações perigosas automaticamente e impede que a criança ou o usuário saia do modo protegido pelo botão Home. Tudo protegido por senha (PIN) e com registro de atividades.
+ficha_loja:
+  titulo: "Senes - Controle parental"
+  descricao_curta: "Bloqueie apps e sites, limite o tempo de uso e impeça fugas pelo botão Home."
+  descricao_completa: |
+    O Senes é um aplicativo Android de controle parental e proteção de foco. Com ele, você define quais aplicativos e sites podem ser usados, bloqueia ações perigosas automaticamente e impede que a criança ou o usuário saia do modo protegido pelo botão Home. Tudo protegido por senha (PIN) e com registro de atividades.
+
+    Recursos:
+    - Bloqueio de aplicativos e sites por lista segura
+    - Impede cliques em links, publicações e seguir automaticamente
+    - Botão Home travado: o Senes vira a tela inicial
+    - Saída somente com PIN do responsável
+    - Horários programados: proteção automática nos horários definidos
+    - Registro de atividades e tentativas bloqueadas
+    - Controle por aplicativo: WhatsApp, YouTube, jogos e mais
+    - 100% off-line: funciona sem internet, tudo no seu aparelho
+
+    Desenvolvido em Flutter, o Senes oferece uma experiência fluida e leve, com interface moderna e foco total em proteção e simplicidade.
+  package_id: com.tecnoficina.senes
+  privacidade_url: https://tecnoficina.com.br/privacidade.html
+  formato: AAB
+  tamanho_mb: 47.4
 icone: fas fa-shield-heart
 cor_icone: '#FF7043'
 features:

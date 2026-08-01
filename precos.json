@@ -1,7 +1,7 @@
 {
   "aleator": {
     "nome": "Aleator",
-    "preco_exibe": "A partir de R$ 12",
+    "preco_exibe": "A partir de R$ 20",
     "planos": [
       {
         "id": "30d",
@@ -16,27 +16,27 @@
         "nome": "90 Dias",
         "preco": 32,
         "periodo": "economize R$ 4",
-        "economia": 4,
         "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 90 dias (R$32)"
+        "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 90 dias (R$32)",
+        "economia": 4
       },
       {
         "id": "180d",
         "nome": "180 Dias",
         "preco": 61,
         "periodo": "6 meses - economize R$ 11",
-        "economia": 11,
         "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 180 dias (R$61)"
+        "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 180 dias (R$61)",
+        "economia": 11
       },
       {
         "id": "360d",
         "nome": "360 Dias",
         "preco": 108,
         "periodo": "1 ano - economize R$ 36",
-        "economia": 36,
         "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 360 dias (R$108)"
+        "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 360 dias (R$108)",
+        "economia": 36
       }
     ],
     "bulk_discount": {
@@ -189,49 +189,22 @@
   },
   "senes": {
     "nome": "Senes",
-    "preco_exibe": "A partir de R$ 12",
+    "preco_exibe": "R$ 6",
     "planos": [
       {
-        "id": "30d",
-        "nome": "30 Dias",
-        "preco": 12,
-        "periodo": "experimente por 1 mês",
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 30 dias (R$12)"
-      },
-      {
-        "id": "90d",
-        "nome": "90 Dias",
-        "preco": 32,
-        "periodo": "economize R$ 4",
-        "economia": 4,
-        "destaque": true,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 90 dias (R$32)"
-      },
-      {
-        "id": "180d",
-        "nome": "180 Dias",
-        "preco": 61,
-        "periodo": "6 meses - economize R$ 11",
-        "economia": 11,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 180 dias (R$61)"
-      },
-      {
         "id": "360d",
-        "nome": "360 Dias",
-        "preco": 108,
-        "periodo": "1 ano - economize R$ 36",
-        "economia": 36,
-        "destaque": false,
-        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 360 dias (R$108)"
+        "nome": "12 Meses",
+        "preco": 6,
+        "periodo": "valor único - 12 meses de uso",
+        "destaque": true,
+        "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Licença de 12 meses (R$6)"
       }
     ],
     "bulk_discount": {
-      "enabled": true,
-      "starting_discount": 0.1,
-      "increment": 0.02,
-      "max_discount": 0.2
+      "enabled": false,
+      "starting_discount": 0.0,
+      "increment": 0.0,
+      "max_discount": 0.0
     }
   }
 }

@@ -20,9 +20,8 @@
       "versao": "v1.0.0-beta",
       "trial": true,
       "tipo_preco": "planos",
-      "preco_exibe": "A partir de R$ 12",
+      "preco_exibe": "A partir de R$ 20",
       "preco_label": "/ licença por período",
-      "preco_valor": 12,
       "whatsapp_text": "Olá! Gostaria de saber mais sobre os planos do Aleator",
       "pagina": "pages/aleator.html",
       "planos": [
@@ -39,27 +38,27 @@
           "nome": "90 Dias",
           "preco": 32,
           "periodo": "economize R$ 4",
-          "economia": 4,
           "destaque": true,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 90 dias (R$32)"
+          "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 90 dias (R$32)",
+          "economia": 4
         },
         {
           "id": "180d",
           "nome": "180 Dias",
           "preco": 61,
           "periodo": "6 meses - economize R$ 11",
-          "economia": 11,
           "destaque": false,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 180 dias (R$61)"
+          "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 180 dias (R$61)",
+          "economia": 11
         },
         {
           "id": "360d",
           "nome": "360 Dias",
           "preco": 108,
           "periodo": "1 ano - economize R$ 36",
-          "economia": 36,
           "destaque": false,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 360 dias (R$108)"
+          "whatsapp_text": "Olá! Gostaria de adquirir o Aleator - Plano de 360 dias (R$108)",
+          "economia": 36
         }
       ],
       "bulk_discount": {
@@ -67,7 +66,8 @@
         "starting_discount": 0.1,
         "increment": 0.02,
         "max_discount": 0.2
-      }
+      },
+      "preco_valor": 12
     },
     {
       "id": "hermes",
@@ -283,66 +283,50 @@
       "categoria": "destaque",
       "descricao_curta": "Controle parental para Android: bloqueie apps e sites, limite o tempo de uso e impeça fugas pelo botão Home.",
       "descricao_longa": "O Senes é um aplicativo Android de controle parental e proteção de foco. Com ele, você define quais aplicativos e sites podem ser usados, bloqueia ações perigosas automaticamente e impede que a criança ou o usuário saia do modo protegido pelo botão Home. Tudo protegido por senha (PIN) e com registro de atividades.",
+      "ficha_loja": {
+        "titulo": "Senes - Controle parental",
+        "descricao_curta": "Bloqueie apps e sites, limite o tempo de uso e impeça fugas pelo botão Home.",
+        "descricao_completa": "O Senes é um aplicativo Android de controle parental e proteção de foco. Com ele, você define quais aplicativos e sites podem ser usados, bloqueia ações perigosas automaticamente e impede que a criança ou o usuário saia do modo protegido pelo botão Home. Tudo protegido por senha (PIN) e com registro de atividades.\n\nRecursos:\n- Bloqueio de aplicativos e sites por lista segura\n- Impede cliques em links, publicações e seguir automaticamente\n- Botão Home travado: o Senes vira a tela inicial\n- Saída somente com PIN do responsável\n- Horários programados: proteção automática nos horários definidos\n- Registro de atividades e tentativas bloqueadas\n- Controle por aplicativo: WhatsApp, YouTube, jogos e mais\n- 100% off-line: funciona sem internet, tudo no seu aparelho\n\nDesenvolvido em Flutter, o Senes oferece uma experiência fluida e leve, com interface moderna e foco total em proteção e simplicidade.\n",
+        "package_id": "com.tecnoficina.senes",
+        "privacidade_url": "https://tecnoficina.com.br/privacidade.html",
+        "formato": "AAB",
+        "tamanho_mb": 47.4
+      },
       "icone": "fas fa-shield-heart",
       "cor_icone": "#FF7043",
       "features": [
         "Bloqueio de aplicativos e sites por lista segura",
         "Impede cliques em links, publicações e seguir automaticamente",
-        "Botão Home travado: o Senes vira a tela inicial",
+        {
+          "Botão Home travado": "o Senes vira a tela inicial"
+        },
         "Saída somente com PIN do responsável",
         "Registro de atividades e tentativas bloqueadas"
       ],
       "download_url": "https://github.com/edmarkes/TecnOficina-Programas/releases/download/v1.0.0-beta/Senes.apk",
       "versao": "v1.0.0-beta",
       "trial": true,
-      "tipo_preco": "planos",
-      "preco_exibe": "A partir de R$ 12",
-      "preco_label": "/ licença por período",
-      "preco_valor": 12,
-      "whatsapp_text": "Olá! Gostaria de saber mais sobre os planos do Senes",
+      "tipo_preco": "unico",
+      "preco_exibe": "R$ 6",
+      "preco_label": "/ 12 meses (valor único)",
+      "preco_valor": 6,
+      "whatsapp_text": "Olá! Gostaria de adquirir o Senes (R$ 6,00 por 12 meses)",
       "pagina": "pages/senes.html",
       "planos": [
         {
-          "id": "30d",
-          "nome": "30 Dias",
-          "preco": 12,
-          "periodo": "experimente por 1 mês",
-          "destaque": false,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 30 dias (R$12)"
-        },
-        {
-          "id": "90d",
-          "nome": "90 Dias",
-          "preco": 32,
-          "periodo": "economize R$ 4",
-          "economia": 4,
-          "destaque": true,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 90 dias (R$32)"
-        },
-        {
-          "id": "180d",
-          "nome": "180 Dias",
-          "preco": 61,
-          "periodo": "6 meses - economize R$ 11",
-          "economia": 11,
-          "destaque": false,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 180 dias (R$61)"
-        },
-        {
           "id": "360d",
-          "nome": "360 Dias",
-          "preco": 108,
-          "periodo": "1 ano - economize R$ 36",
-          "economia": 36,
-          "destaque": false,
-          "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Plano de 360 dias (R$108)"
+          "nome": "12 Meses",
+          "preco": 6,
+          "periodo": "valor único - 12 meses de uso",
+          "destaque": true,
+          "whatsapp_text": "Olá! Gostaria de adquirir o Senes - Licença de 12 meses (R$6)"
         }
       ],
       "bulk_discount": {
-        "enabled": true,
-        "starting_discount": 0.1,
-        "increment": 0.02,
-        "max_discount": 0.2
+        "enabled": false,
+        "starting_discount": 0.0,
+        "increment": 0.0,
+        "max_discount": 0.0
       }
     }
   ],
